@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SEVENTEEN ARCHIVE">
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7CAC9"/>
+      <stop offset="1" stop-color="#92A8D1"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#F7F4EE"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#1A191D" stroke-opacity=".12"/>
+  <path d="M32 10 54 32 32 54 10 32Z" fill="none" stroke="url(#wash)" stroke-width="2"/>
+  <path d="M32 18 46 32 32 46 18 32Z" fill="none" stroke="#1A191D" stroke-width="1.6"/>
+  <circle cx="32" cy="32" r="2.4" fill="#1A191D"/>
+</svg>

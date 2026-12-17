@@ -1,0 +1,153 @@
+[
+  {
+    "id": "hip-hop-team",
+    "name": "Hip-Hop Team",
+    "type": "fixed",
+    "memberIds": [
+      "s-coups",
+      "wonwoo",
+      "mingyu",
+      "vernon"
+    ],
+    "debutDate": "",
+    "source": "成员_小分队 sheet"
+  },
+  {
+    "id": "vocal-team",
+    "name": "Vocal Team",
+    "type": "fixed",
+    "memberIds": [
+      "jeonghan",
+      "joshua",
+      "woozi",
+      "dk",
+      "seungkwan"
+    ],
+    "debutDate": "",
+    "source": "成员_小分队 sheet"
+  },
+  {
+    "id": "performance-team",
+    "name": "Performance Team",
+    "type": "fixed",
+    "memberIds": [
+      "jun",
+      "hoshi",
+      "the-8",
+      "dino"
+    ],
+    "debutDate": "",
+    "source": "成员_小分队 sheet"
+  },
+  {
+    "id": "svt-leaders",
+    "name": "SVT Leaders",
+    "type": "special",
+    "memberIds": [
+      "s-coups",
+      "hoshi",
+      "woozi"
+    ],
+    "debutDate": "",
+    "source": "SITE_BRIEF §5.4（总表无此行，需在 Excel 补一行）"
+  },
+  {
+    "id": "bss",
+    "name": "BSS",
+    "type": "special",
+    "memberIds": [
+      "hoshi",
+      "dk",
+      "seungkwan"
+    ],
+    "debutDate": "",
+    "source": "成员_小分队 sheet（无小分队_补充行，发行日待补）"
+  },
+  {
+    "id": "jxj",
+    "name": "JxJ",
+    "nameFull": "JxJ（JEONGHAN X JOSHUA / 정한 X 조슈아）",
+    "type": "special",
+    "memberIds": [
+      "jeonghan",
+      "joshua"
+    ],
+    "debutDate": "2026-10-19",
+    "representativeWork": "DREAMSCAPE（主打 12 o'clock）",
+    "source": "小分队_补充 sheet"
+  },
+  {
+    "id": "jxw",
+    "name": "JxW",
+    "nameFull": "JxW（JEONGHAN X WONWOO / 정한 X 원우）",
+    "type": "special",
+    "memberIds": [
+      "jeonghan",
+      "wonwoo"
+    ],
+    "debutDate": "2024-06-17",
+    "representativeWork": "THIS MAN（主打 Last Night）",
+    "source": "小分队_补充 sheet"
+  },
+  {
+    "id": "hxw",
+    "name": "HxW",
+    "type": "special",
+    "memberIds": [
+      "hoshi",
+      "woozi"
+    ],
+    "debutDate": "",
+    "source": "成员_小分队 sheet（无小分队_补充行，发行日待补）"
+  },
+  {
+    "id": "cxm",
+    "name": "CxM",
+    "nameFull": "CxM（S.COUPS X MINGYU / 에스쿱스 X 민규）",
+    "type": "special",
+    "memberIds": [
+      "s-coups",
+      "mingyu"
+    ],
+    "debutDate": "2025-09-29",
+    "representativeWork": "HYPE VIBES（主打 5, 4, 3 (Pretty Woman) feat. Lay Bankz）",
+    "source": "小分队_补充 sheet"
+  },
+  {
+    "id": "dxs",
+    "name": "DxS",
+    "nameFull": "DxS（DK X SEUNGKWAN / 도겸 X 승관）",
+    "type": "special",
+    "memberIds": [
+      "dk",
+      "seungkwan"
+    ],
+    "debutDate": "2026-01-12",
+    "representativeWork": "Serenade（소야곡；主打 Blue）",
+    "source": "小分队_补充 sheet"
+  },
+  {
+    "id": "v8",
+    "name": "V8",
+    "nameFull": "V8（VERNON X THE 8 / 버논 X 디에잇）",
+    "type": "special",
+    "memberIds": [
+      "the-8",
+      "vernon"
+    ],
+    "debutDate": "2026-06-29",
+    "representativeWork": "V8（主打 singasong）",
+    "source": "小分队_补充 sheet"
+  },
+  {
+    "id": "picheolin",
+    "name": "Picheolin",
+    "nameFull": "PI CHEOLIN · 피철인（DINO 的中年分身）",
+    "type": "special",
+    "memberIds": [
+      "dino"
+    ],
+    "debutDate": "2026-08-03",
+    "source": "小分队_补充 sheet；单人分身企划，非 13 人编制内小分队"
+  }
+]

@@ -1,0 +1,1409 @@
+[
+  {
+    "id": "boys-wish",
+    "label": "LIKE SEVENTEEN – Boys Wish",
+    "kind": "standalone",
+    "source": "https://en.wikipedia.org/wiki/List_of_Seventeen_live_performances",
+    "shows": [
+      {
+        "date": "2015-12-24",
+        "city": "首尔",
+        "venue": "Yongsan Art Hall"
+      },
+      {
+        "date": "2015-12-25",
+        "city": "首尔",
+        "venue": "Yongsan Art Hall",
+        "note": "第 1 场"
+      },
+      {
+        "date": "2015-12-25",
+        "city": "首尔",
+        "venue": "Yongsan Art Hall",
+        "note": "第 2 场"
+      },
+      {
+        "date": "2015-12-26",
+        "city": "首尔",
+        "venue": "Yongsan Art Hall"
+      },
+      {
+        "date": "2016-02-13",
+        "city": "首尔",
+        "venue": "SK Olympic Handball Gymnasium"
+      },
+      {
+        "date": "2016-02-14",
+        "city": "首尔",
+        "venue": "SK Olympic Handball Gymnasium"
+      }
+    ],
+    "subtitle": "含 Boys Wish Encore Concert（2016-02-13/14）",
+    "poster": "/images/live/concert/2015-LIKE-SEVENTEEN-Boys-Wish.webp"
+  },
+  {
+    "id": "shining-diamonds",
+    "label": "SHINING DIAMONDS",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/List_of_Seventeen_live_performances",
+    "shows": [
+      {
+        "date": "2016-07-30",
+        "city": "首尔",
+        "venue": "Jamsil Arena"
+      },
+      {
+        "date": "2016-07-31",
+        "city": "首尔",
+        "venue": "Jamsil Arena"
+      },
+      {
+        "date": "2016-08-05",
+        "city": "大阪",
+        "venue": "Grand Cube Osaka",
+        "note": "第 1 场"
+      },
+      {
+        "date": "2016-08-05",
+        "city": "大阪",
+        "venue": "Grand Cube Osaka",
+        "note": "第 2 场"
+      },
+      {
+        "date": "2016-08-08",
+        "city": "东京",
+        "venue": "Nakano Sun Plaza Hall"
+      },
+      {
+        "date": "2016-08-09",
+        "city": "东京",
+        "venue": "Nakano Sun Plaza Hall",
+        "note": "第 1 场"
+      },
+      {
+        "date": "2016-08-09",
+        "city": "东京",
+        "venue": "Nakano Sun Plaza Hall",
+        "note": "第 2 场"
+      },
+      {
+        "date": "2016-08-13",
+        "city": "新加坡",
+        "venue": "MegaBox Convention Centre"
+      },
+      {
+        "date": "2016-08-14",
+        "city": "帕拉尼亚克",
+        "venue": "The Theatre at Solaire"
+      },
+      {
+        "date": "2016-08-15",
+        "city": "帕拉尼亚克",
+        "venue": "The Theatre at Solaire"
+      },
+      {
+        "date": "2016-08-20",
+        "city": "雅加达",
+        "venue": "Balai Sarbini"
+      },
+      {
+        "date": "2016-08-21",
+        "city": "曼谷",
+        "venue": "Muang Thai GMM Live House"
+      },
+      {
+        "date": "2016-08-27",
+        "city": "墨尔本",
+        "venue": "Melbourne Convention and Exhibition Centre"
+      },
+      {
+        "date": "2016-08-28",
+        "city": "悉尼",
+        "venue": "Big Top Sydney"
+      },
+      {
+        "date": "2016-08-30",
+        "city": "奥克兰",
+        "venue": "The Trusts Arena"
+      },
+      {
+        "date": "2016-09-04",
+        "city": "香港",
+        "venue": "KITEC"
+      },
+      {
+        "date": "2016-09-09",
+        "city": "北京",
+        "venue": "Huiyuan Space",
+        "status": "cancelled",
+        "note": "取消"
+      },
+      {
+        "date": "2016-09-11",
+        "city": "台北",
+        "venue": "ATT Show Box"
+      }
+    ]
+  },
+  {
+    "id": "say-the-name",
+    "label": "17 Japan Concert 'Say The Name #SEVENTEEN'",
+    "kind": "standalone",
+    "source": "https://en.wikipedia.org/wiki/List_of_Seventeen_live_performances",
+    "shows": [
+      {
+        "date": "2017-02-15",
+        "city": "神户",
+        "venue": "World Memorial Hall"
+      },
+      {
+        "date": "2017-02-16",
+        "city": "神户",
+        "venue": "World Memorial Hall"
+      },
+      {
+        "date": "2017-02-18",
+        "city": "神户",
+        "venue": "World Memorial Hall"
+      },
+      {
+        "date": "2017-02-19",
+        "city": "神户",
+        "venue": "World Memorial Hall"
+      },
+      {
+        "date": "2017-02-21",
+        "city": "横滨",
+        "venue": "Yokohama Arena"
+      },
+      {
+        "date": "2017-02-22",
+        "city": "横滨",
+        "venue": "Yokohama Arena"
+      }
+    ],
+    "poster": "/images/live/concert/2017-Say-The-Name-Japan.webp"
+  },
+  {
+    "id": "diamond-edge",
+    "label": "DIAMOND EDGE",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/Diamond_Edge_World_Tour",
+    "shows": [
+      {
+        "date": "2017-07-14",
+        "city": "首尔",
+        "venue": "Jamsil Auxiliary Stadium"
+      },
+      {
+        "date": "2017-07-15",
+        "city": "首尔",
+        "venue": "Jamsil Auxiliary Stadium"
+      },
+      {
+        "date": "2017-07-16",
+        "city": "首尔",
+        "venue": "Jamsil Auxiliary Stadium"
+      },
+      {
+        "date": "2017-07-26",
+        "city": "埼玉",
+        "venue": "Saitama Super Arena"
+      },
+      {
+        "date": "2017-07-27",
+        "city": "埼玉",
+        "venue": "Saitama Super Arena"
+      },
+      {
+        "date": "2017-08-05",
+        "city": "曼谷",
+        "venue": "Thunder Dome"
+      },
+      {
+        "date": "2017-08-12",
+        "city": "香港",
+        "venue": "AsiaWorld–Expo Hall 10"
+      },
+      {
+        "date": "2017-08-18",
+        "city": "罗斯蒙特",
+        "venue": "Rosemont Theatre"
+      },
+      {
+        "date": "2017-08-23",
+        "city": "大草原城",
+        "venue": "Verizon Theatre at Grand Prairie"
+      },
+      {
+        "date": "2017-08-25",
+        "city": "多伦多",
+        "venue": "Massey Hall"
+      },
+      {
+        "date": "2017-08-27",
+        "city": "纽约",
+        "venue": "Terminal 5"
+      },
+      {
+        "date": "2017-08-29",
+        "city": "圣地亚哥",
+        "venue": "Movistar Arena"
+      },
+      {
+        "date": "2017-09-09",
+        "city": "吉隆坡",
+        "venue": "Stadium Negara"
+      },
+      {
+        "date": "2017-09-23",
+        "city": "唐格朗",
+        "venue": "Indonesia Convention Exhibition Hall 3A"
+      },
+      {
+        "date": "2017-09-29",
+        "city": "新加坡",
+        "venue": "Suntec Singapore Convention and Exhibition Centre, Halls 601–604"
+      },
+      {
+        "date": "2017-10-01",
+        "city": "新北",
+        "venue": "Xinzhuang Gymnasium"
+      },
+      {
+        "date": "2017-10-06",
+        "city": "帕赛",
+        "venue": "SM Mall of Asia Arena"
+      }
+    ],
+    "poster": "/images/live/concert/2017-DIAMOND-EDGE-Manila.jpg",
+    "videoTour": "DIAMOND EDGE"
+  },
+  {
+    "id": "svt-japan",
+    "label": "2018 JAPAN ARENA TOUR 'SVT'",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/SVT_Japan_Arena_Tour",
+    "shows": [
+      {
+        "date": "2018-02-21",
+        "city": "横滨",
+        "venue": "Yokohama Arena"
+      },
+      {
+        "date": "2018-02-22",
+        "city": "横滨",
+        "venue": "Yokohama Arena"
+      },
+      {
+        "date": "2018-02-27",
+        "city": "大阪",
+        "venue": "Osaka-jō Hall"
+      },
+      {
+        "date": "2018-02-28",
+        "city": "大阪",
+        "venue": "Osaka-jō Hall"
+      },
+      {
+        "date": "2018-03-06",
+        "city": "名古屋",
+        "venue": "Nippon Gaishi Hall"
+      },
+      {
+        "date": "2018-03-07",
+        "city": "名古屋",
+        "venue": "Nippon Gaishi Hall"
+      }
+    ],
+    "poster": "/images/live/concert/2018-JAPAN-ARENA-TOUR-SVT.webp"
+  },
+  {
+    "id": "ideal-cut",
+    "label": "IDEAL CUT",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/Ideal_Cut_Tour",
+    "shows": [
+      {
+        "date": "2018-06-28",
+        "city": "首尔",
+        "venue": "Jamsil Arena"
+      },
+      {
+        "date": "2018-06-29",
+        "city": "首尔",
+        "venue": "Jamsil Arena"
+      },
+      {
+        "date": "2018-06-30",
+        "city": "首尔",
+        "venue": "Jamsil Arena"
+      },
+      {
+        "date": "2018-07-01",
+        "city": "首尔",
+        "venue": "Jamsil Arena"
+      },
+      {
+        "date": "2018-08-31",
+        "city": "香港",
+        "venue": "AsiaWorld–Arena"
+      },
+      {
+        "date": "2018-09-04",
+        "city": "埼玉",
+        "venue": "Saitama Super Arena"
+      },
+      {
+        "date": "2018-09-05",
+        "city": "埼玉",
+        "venue": "Saitama Super Arena"
+      },
+      {
+        "date": "2018-09-06",
+        "city": "埼玉",
+        "venue": "Saitama Super Arena"
+      },
+      {
+        "date": "2018-09-08",
+        "city": "埼玉",
+        "venue": "Saitama Super Arena"
+      },
+      {
+        "date": "2018-09-09",
+        "city": "埼玉",
+        "venue": "Saitama Super Arena"
+      },
+      {
+        "date": "2018-09-16",
+        "city": "雅加达",
+        "venue": "ICE BSD City Hall 3A"
+      },
+      {
+        "date": "2018-09-21",
+        "city": "新加坡",
+        "venue": "Singapore Indoor Stadium"
+      },
+      {
+        "date": "2018-09-23",
+        "city": "吉隆坡",
+        "venue": "MIECC"
+      },
+      {
+        "date": "2018-09-29",
+        "city": "帕赛",
+        "venue": "SM Mall of Asia Arena"
+      },
+      {
+        "date": "2018-10-06",
+        "city": "台北",
+        "venue": "Xinzhuang Gymnasium"
+      },
+      {
+        "date": "2018-10-07",
+        "city": "台北",
+        "venue": "Xinzhuang Gymnasium"
+      },
+      {
+        "date": "2018-11-03",
+        "city": "首尔",
+        "venue": "Olympic Gymnastics Arena"
+      },
+      {
+        "date": "2018-11-04",
+        "city": "首尔",
+        "venue": "Olympic Gymnastics Arena"
+      }
+    ],
+    "subtitle": "含 IDEAL CUT – THE FINAL SCENE 首尔安可（2018-11-03/04）",
+    "poster": "/images/live/concert/2018-IDEAL-CUT.webp"
+  },
+  {
+    "id": "haru",
+    "label": "2019 JAPAN TOUR 'HARU'",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/Haru_Japan_Tour",
+    "shows": [
+      {
+        "date": "2019-04-02",
+        "city": "福冈",
+        "venue": "Marine Messe Fukuoka"
+      },
+      {
+        "date": "2019-04-03",
+        "city": "福冈",
+        "venue": "Marine Messe Fukuoka"
+      },
+      {
+        "date": "2019-04-06",
+        "city": "袋井",
+        "venue": "Ecopa Arena"
+      },
+      {
+        "date": "2019-04-07",
+        "city": "袋井",
+        "venue": "Ecopa Arena"
+      },
+      {
+        "date": "2019-04-09",
+        "city": "埼玉",
+        "venue": "Saitama Super Arena"
+      },
+      {
+        "date": "2019-04-10",
+        "city": "埼玉",
+        "venue": "Saitama Super Arena"
+      },
+      {
+        "date": "2019-04-19",
+        "city": "千叶",
+        "venue": "Makuhari Messe International Exhibition Halls 9–11"
+      },
+      {
+        "date": "2019-04-20",
+        "city": "千叶",
+        "venue": "Makuhari Messe International Exhibition Halls 9–11"
+      },
+      {
+        "date": "2019-04-21",
+        "city": "千叶",
+        "venue": "Makuhari Messe International Exhibition Halls 9–11"
+      },
+      {
+        "date": "2019-04-25",
+        "city": "大阪",
+        "venue": "Osaka-jō Hall"
+      },
+      {
+        "date": "2019-04-26",
+        "city": "大阪",
+        "venue": "Osaka-jō Hall"
+      },
+      {
+        "date": "2019-04-27",
+        "city": "大阪",
+        "venue": "Osaka-jō Hall"
+      }
+    ],
+    "poster": "/images/live/concert/2019-HARU.webp"
+  },
+  {
+    "id": "ode-to-you",
+    "label": "ODE TO YOU",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/Ode_to_You_World_Tour",
+    "shows": [
+      {
+        "date": "2019-08-30",
+        "city": "首尔",
+        "venue": "KSPO Dome"
+      },
+      {
+        "date": "2019-08-31",
+        "city": "首尔",
+        "venue": "KSPO Dome"
+      },
+      {
+        "date": "2019-09-01",
+        "city": "首尔",
+        "venue": "KSPO Dome"
+      },
+      {
+        "date": "2019-10-08",
+        "city": "大阪",
+        "venue": "Osaka-jō Hall"
+      },
+      {
+        "date": "2019-10-09",
+        "city": "大阪",
+        "venue": "Osaka-jō Hall"
+      },
+      {
+        "date": "2019-10-12",
+        "city": "名古屋",
+        "venue": "Aichi Sky Expo Hall A",
+        "status": "cancelled",
+        "note": "取消 · 台风海贝思"
+      },
+      {
+        "date": "2019-10-13",
+        "city": "名古屋",
+        "venue": "Aichi Sky Expo Hall A"
+      },
+      {
+        "date": "2019-10-14",
+        "city": "名古屋",
+        "venue": "Aichi Sky Expo Hall A"
+      },
+      {
+        "date": "2019-10-30",
+        "city": "横滨",
+        "venue": "Yokohama Arena"
+      },
+      {
+        "date": "2019-10-31",
+        "city": "横滨",
+        "venue": "Yokohama Arena"
+      },
+      {
+        "date": "2019-11-07",
+        "city": "千叶",
+        "venue": "Makuhari Messe"
+      },
+      {
+        "date": "2019-11-08",
+        "city": "千叶",
+        "venue": "Makuhari Messe"
+      },
+      {
+        "date": "2019-11-09",
+        "city": "千叶",
+        "venue": "Makuhari Messe"
+      },
+      {
+        "date": "2019-11-16",
+        "city": "雅加达",
+        "venue": "Istora Senayan"
+      },
+      {
+        "date": "2019-11-23",
+        "city": "曼谷",
+        "venue": "Thunder Dome"
+      },
+      {
+        "date": "2019-11-24",
+        "city": "曼谷",
+        "venue": "Thunder Dome"
+      },
+      {
+        "date": "2020-01-10",
+        "city": "纽瓦克",
+        "venue": "Prudential Center"
+      },
+      {
+        "date": "2020-01-12",
+        "city": "芝加哥",
+        "venue": "United Center"
+      },
+      {
+        "date": "2020-01-14",
+        "city": "达拉斯",
+        "venue": "Toyota Music Factory (Pavilion)"
+      },
+      {
+        "date": "2020-01-15",
+        "city": "休斯顿",
+        "venue": "Smart Financial Centre"
+      },
+      {
+        "date": "2020-01-17",
+        "city": "墨西哥城",
+        "venue": "Palacio de los Deportes"
+      },
+      {
+        "date": "2020-01-19",
+        "city": "洛杉矶",
+        "venue": "The Forum"
+      },
+      {
+        "date": "2020-01-21",
+        "city": "圣何塞",
+        "venue": "SAP Center"
+      },
+      {
+        "date": "2020-01-23",
+        "city": "西雅图",
+        "venue": "ShoWare Center"
+      },
+      {
+        "date": "2020-02-08",
+        "city": "帕赛",
+        "venue": "Mall of Asia Arena"
+      },
+      {
+        "date": "2020-02-22",
+        "city": "吉隆坡",
+        "venue": "Axiata Arena",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-02-29",
+        "city": "桃园",
+        "venue": "NTSU Arena",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-03-03",
+        "city": "马德里",
+        "venue": "WiZink Center",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-03-05",
+        "city": "巴黎",
+        "venue": "La Seine Musicale",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-03-08",
+        "city": "伦敦",
+        "venue": "The SSE Arena",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-03-10",
+        "city": "柏林",
+        "venue": "Mercedes-Benz Arena",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      }
+    ],
+    "poster": "/images/live/concert/2019-ODE-TO-YOU.jpg",
+    "videoTour": "ODE TO YOU"
+  },
+  {
+    "id": "japan-dome-2020",
+    "label": "2020 JAPAN DOME TOUR 'SVT'",
+    "kind": "cancelled-tour",
+    "source": "https://en.wikipedia.org/wiki/List_of_Seventeen_live_performances",
+    "shows": [
+      {
+        "date": "2020-05-09",
+        "city": "所泽",
+        "venue": "Seibu Dome",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-05-10",
+        "city": "所泽",
+        "venue": "Seibu Dome",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-05-19",
+        "city": "东京",
+        "venue": "Tokyo Dome",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-05-20",
+        "city": "东京",
+        "venue": "Tokyo Dome",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-05-23",
+        "city": "福冈",
+        "venue": "Fukuoka PayPay Dome",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-05-24",
+        "city": "福冈",
+        "venue": "Fukuoka PayPay Dome",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-05-27",
+        "city": "大阪",
+        "venue": "Kyocera Dome Osaka",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      },
+      {
+        "date": "2020-05-28",
+        "city": "大阪",
+        "venue": "Kyocera Dome Osaka",
+        "status": "cancelled",
+        "note": "取消 · COVID-19"
+      }
+    ],
+    "subtitle": "整组取消，不计入已举办场次"
+  },
+  {
+    "id": "online",
+    "label": "线上演唱会 IN-COMPLETE / POWER OF LOVE",
+    "kind": "online",
+    "source": "https://en.wikipedia.org/wiki/List_of_Seventeen_live_performances",
+    "shows": [
+      {
+        "date": "2021-01-23",
+        "city": "首尔",
+        "venue": "Weverse Online Streaming",
+        "note": "线上 · IN-COMPLETE"
+      },
+      {
+        "date": "2021-11-14",
+        "city": "首尔",
+        "venue": "KSPO Dome / Weverse Online Streaming",
+        "note": "线上 · POWER OF LOVE \"Power\""
+      },
+      {
+        "date": "2021-11-18",
+        "city": "首尔",
+        "venue": "KSPO Dome / Weverse Online Streaming",
+        "note": "线上 · POWER OF LOVE Japan"
+      },
+      {
+        "date": "2021-11-21",
+        "city": "首尔",
+        "venue": "KSPO Dome / Weverse Online Streaming",
+        "note": "线上 · POWER OF LOVE \"Love\""
+      }
+    ],
+    "poster": "/images/live/concert/2021-IN-COMPLETE.webp"
+  },
+  {
+    "id": "be-the-sun",
+    "label": "BE THE SUN",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/Be_The_Sun_World_Tour",
+    "shows": [
+      {
+        "date": "2022-06-25",
+        "city": "首尔",
+        "venue": "Gocheok Sky Dome"
+      },
+      {
+        "date": "2022-06-26",
+        "city": "首尔",
+        "venue": "Gocheok Sky Dome"
+      },
+      {
+        "date": "2022-08-10",
+        "city": "温哥华",
+        "venue": "Rogers Arena"
+      },
+      {
+        "date": "2022-08-12",
+        "city": "西雅图",
+        "venue": "Climate Pledge Arena"
+      },
+      {
+        "date": "2022-08-14",
+        "city": "奥克兰",
+        "venue": "Oakland Arena"
+      },
+      {
+        "date": "2022-08-17",
+        "city": "洛杉矶",
+        "venue": "Kia Forum"
+      },
+      {
+        "date": "2022-08-20",
+        "city": "休斯顿",
+        "venue": "Toyota Center"
+      },
+      {
+        "date": "2022-08-23",
+        "city": "沃思堡",
+        "venue": "Dickies Arena"
+      },
+      {
+        "date": "2022-08-25",
+        "city": "芝加哥",
+        "venue": "United Center"
+      },
+      {
+        "date": "2022-08-28",
+        "city": "华盛顿",
+        "venue": "Capital One Arena"
+      },
+      {
+        "date": "2022-08-30",
+        "city": "亚特兰大",
+        "venue": "State Farm Arena"
+      },
+      {
+        "date": "2022-09-01",
+        "city": "贝尔蒙特公园",
+        "venue": "UBS Arena"
+      },
+      {
+        "date": "2022-09-03",
+        "city": "多伦多",
+        "venue": "Scotiabank Arena"
+      },
+      {
+        "date": "2022-09-06",
+        "city": "纽瓦克",
+        "venue": "Prudential Center"
+      },
+      {
+        "date": "2022-09-24",
+        "city": "雅加达",
+        "venue": "Indonesia Convention Exhibition"
+      },
+      {
+        "date": "2022-09-25",
+        "city": "雅加达",
+        "venue": "Indonesia Convention Exhibition"
+      },
+      {
+        "date": "2022-10-01",
+        "city": "曼谷",
+        "venue": "Impact Challenger Hall"
+      },
+      {
+        "date": "2022-10-02",
+        "city": "曼谷",
+        "venue": "Impact Challenger Hall"
+      },
+      {
+        "date": "2022-10-08",
+        "city": "帕赛",
+        "venue": "SM Mall of Asia Arena"
+      },
+      {
+        "date": "2022-10-09",
+        "city": "帕赛",
+        "venue": "SM Mall of Asia Arena"
+      },
+      {
+        "date": "2022-10-13",
+        "city": "新加坡",
+        "venue": "Singapore Indoor Stadium"
+      },
+      {
+        "date": "2022-11-19",
+        "city": "大阪",
+        "venue": "Kyocera Dome Osaka"
+      },
+      {
+        "date": "2022-11-20",
+        "city": "大阪",
+        "venue": "Kyocera Dome Osaka"
+      },
+      {
+        "date": "2022-11-26",
+        "city": "东京",
+        "venue": "Tokyo Dome"
+      },
+      {
+        "date": "2022-11-27",
+        "city": "东京",
+        "venue": "Tokyo Dome"
+      },
+      {
+        "date": "2022-12-03",
+        "city": "名古屋",
+        "venue": "Vantelin Dome Nagoya"
+      },
+      {
+        "date": "2022-12-04",
+        "city": "名古屋",
+        "venue": "Vantelin Dome Nagoya"
+      },
+      {
+        "date": "2022-12-17",
+        "city": "布拉干",
+        "venue": "Philippine Arena"
+      },
+      {
+        "date": "2022-12-28",
+        "city": "雅加达",
+        "venue": "Gelora Bung Karno Madya Stadium"
+      }
+    ],
+    "poster": "/images/live/concert/2022-BE-THE-SUN-Seoul.webp",
+    "videoTour": "BE THE SUN"
+  },
+  {
+    "id": "follow",
+    "label": "FOLLOW",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/Follow_Tour",
+    "shows": [
+      {
+        "date": "2023-07-21",
+        "city": "首尔",
+        "venue": "Gocheok Sky Dome"
+      },
+      {
+        "date": "2023-07-22",
+        "city": "首尔",
+        "venue": "Gocheok Sky Dome"
+      },
+      {
+        "date": "2023-09-06",
+        "city": "东京",
+        "venue": "Tokyo Dome"
+      },
+      {
+        "date": "2023-09-07",
+        "city": "东京",
+        "venue": "Tokyo Dome"
+      },
+      {
+        "date": "2023-11-23",
+        "city": "埼玉",
+        "venue": "Belluna Dome"
+      },
+      {
+        "date": "2023-11-24",
+        "city": "埼玉",
+        "venue": "Belluna Dome"
+      },
+      {
+        "date": "2023-11-30",
+        "city": "名古屋",
+        "venue": "Vantelin Dome Nagoya"
+      },
+      {
+        "date": "2023-12-02",
+        "city": "名古屋",
+        "venue": "Vantelin Dome Nagoya"
+      },
+      {
+        "date": "2023-12-03",
+        "city": "名古屋",
+        "venue": "Vantelin Dome Nagoya"
+      },
+      {
+        "date": "2023-12-07",
+        "city": "大阪",
+        "venue": "Kyocera Dome Osaka"
+      },
+      {
+        "date": "2023-12-09",
+        "city": "大阪",
+        "venue": "Kyocera Dome Osaka"
+      },
+      {
+        "date": "2023-12-10",
+        "city": "大阪",
+        "venue": "Kyocera Dome Osaka"
+      },
+      {
+        "date": "2023-12-16",
+        "city": "福冈",
+        "venue": "Fukuoka PayPay Dome"
+      },
+      {
+        "date": "2023-12-17",
+        "city": "福冈",
+        "venue": "Fukuoka PayPay Dome"
+      },
+      {
+        "date": "2023-12-23",
+        "city": "曼谷",
+        "venue": "Rajamangala National Stadium"
+      },
+      {
+        "date": "2023-12-24",
+        "city": "曼谷",
+        "venue": "Rajamangala National Stadium"
+      },
+      {
+        "date": "2024-01-13",
+        "city": "布拉干",
+        "venue": "Philippine Sports Stadium"
+      },
+      {
+        "date": "2024-01-14",
+        "city": "布拉干",
+        "venue": "Philippine Sports Stadium"
+      },
+      {
+        "date": "2024-01-20",
+        "city": "澳门",
+        "venue": "Olympic Sports Center Stadium"
+      },
+      {
+        "date": "2024-01-21",
+        "city": "澳门",
+        "venue": "Olympic Sports Center Stadium"
+      }
+    ],
+    "poster": "/images/live/concert/2023-FOLLOW-Seoul.webp",
+    "videoTour": "FOLLOW"
+  },
+  {
+    "id": "follow-again",
+    "label": "FOLLOW AGAIN",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/Follow_Tour",
+    "shows": [
+      {
+        "date": "2024-03-30",
+        "city": "仁川",
+        "venue": "Incheon Asiad Main Stadium"
+      },
+      {
+        "date": "2024-03-31",
+        "city": "仁川",
+        "venue": "Incheon Asiad Main Stadium"
+      },
+      {
+        "date": "2024-04-27",
+        "city": "首尔",
+        "venue": "Seoul World Cup Stadium"
+      },
+      {
+        "date": "2024-04-28",
+        "city": "首尔",
+        "venue": "Seoul World Cup Stadium"
+      },
+      {
+        "date": "2024-05-18",
+        "city": "大阪",
+        "venue": "Yanmar Stadium Nagai"
+      },
+      {
+        "date": "2024-05-19",
+        "city": "大阪",
+        "venue": "Yanmar Stadium Nagai"
+      },
+      {
+        "date": "2024-05-25",
+        "city": "横滨",
+        "venue": "Nissan Stadium"
+      },
+      {
+        "date": "2024-05-26",
+        "city": "横滨",
+        "venue": "Nissan Stadium"
+      }
+    ],
+    "subtitle": "FOLLOW 安可段；与 FOLLOW 合计 28 场",
+    "poster": "/images/live/concert/2024-FOLLOW-AGAIN-Incheon.jpg",
+    "videoTour": "FOLLOW AGAIN"
+  },
+  {
+    "id": "right-here",
+    "label": "RIGHT HERE",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/Right_Here_World_Tour",
+    "shows": [
+      {
+        "date": "2024-10-12",
+        "city": "高阳",
+        "venue": "Goyang Stadium"
+      },
+      {
+        "date": "2024-10-13",
+        "city": "高阳",
+        "venue": "Goyang Stadium"
+      },
+      {
+        "date": "2024-10-22",
+        "city": "罗斯蒙特",
+        "venue": "Allstate Arena"
+      },
+      {
+        "date": "2024-10-23",
+        "city": "罗斯蒙特",
+        "venue": "Allstate Arena"
+      },
+      {
+        "date": "2024-10-25",
+        "city": "埃尔蒙特",
+        "venue": "UBS Arena"
+      },
+      {
+        "date": "2024-10-27",
+        "city": "埃尔蒙特",
+        "venue": "UBS Arena"
+      },
+      {
+        "date": "2024-10-31",
+        "city": "圣安东尼奥",
+        "venue": "Frost Bank Center"
+      },
+      {
+        "date": "2024-11-01",
+        "city": "圣安东尼奥",
+        "venue": "Frost Bank Center"
+      },
+      {
+        "date": "2024-11-05",
+        "city": "奥克兰",
+        "venue": "Oakland Arena"
+      },
+      {
+        "date": "2024-11-06",
+        "city": "奥克兰",
+        "venue": "Oakland Arena"
+      },
+      {
+        "date": "2024-11-09",
+        "city": "洛杉矶",
+        "venue": "BMO Stadium"
+      },
+      {
+        "date": "2024-11-10",
+        "city": "洛杉矶",
+        "venue": "BMO Stadium"
+      },
+      {
+        "date": "2024-11-29",
+        "city": "名古屋",
+        "venue": "Vantelin Dome"
+      },
+      {
+        "date": "2024-11-30",
+        "city": "名古屋",
+        "venue": "Vantelin Dome"
+      },
+      {
+        "date": "2024-12-04",
+        "city": "东京",
+        "venue": "Tokyo Dome"
+      },
+      {
+        "date": "2024-12-05",
+        "city": "东京",
+        "venue": "Tokyo Dome"
+      },
+      {
+        "date": "2024-12-12",
+        "city": "大阪",
+        "venue": "Kyocera Dome"
+      },
+      {
+        "date": "2024-12-14",
+        "city": "大阪",
+        "venue": "Kyocera Dome"
+      },
+      {
+        "date": "2024-12-15",
+        "city": "大阪",
+        "venue": "Kyocera Dome"
+      },
+      {
+        "date": "2024-12-19",
+        "city": "福冈",
+        "venue": "Mizuho PayPay Dome"
+      },
+      {
+        "date": "2024-12-21",
+        "city": "福冈",
+        "venue": "Mizuho PayPay Dome"
+      },
+      {
+        "date": "2024-12-22",
+        "city": "福冈",
+        "venue": "Mizuho PayPay Dome"
+      },
+      {
+        "date": "2025-01-18",
+        "city": "博卡韦",
+        "venue": "Philippine Sports Stadium"
+      },
+      {
+        "date": "2025-01-19",
+        "city": "博卡韦",
+        "venue": "Philippine Sports Stadium"
+      },
+      {
+        "date": "2025-01-25",
+        "city": "新加坡",
+        "venue": "National Stadium"
+      },
+      {
+        "date": "2025-01-26",
+        "city": "新加坡",
+        "venue": "National Stadium"
+      },
+      {
+        "date": "2025-02-08",
+        "city": "雅加达",
+        "venue": "Jakarta International Stadium"
+      },
+      {
+        "date": "2025-02-09",
+        "city": "雅加达",
+        "venue": "Jakarta International Stadium"
+      },
+      {
+        "date": "2025-02-15",
+        "city": "曼谷",
+        "venue": "Rajamangala National Stadium"
+      },
+      {
+        "date": "2025-02-16",
+        "city": "曼谷",
+        "venue": "Rajamangala National Stadium"
+      }
+    ],
+    "poster": "/images/live/concert/2024-RIGHT-HERE-Goyang.webp",
+    "videoTour": "RIGHT HERE"
+  },
+  {
+    "id": "new",
+    "label": "NEW_",
+    "kind": "tour",
+    "source": "https://en.wikipedia.org/wiki/New_World_Tour",
+    "shows": [
+      {
+        "date": "2025-09-13",
+        "city": "仁川",
+        "venue": "Incheon Asiad Main Stadium"
+      },
+      {
+        "date": "2025-09-14",
+        "city": "仁川",
+        "venue": "Incheon Asiad Main Stadium"
+      },
+      {
+        "date": "2025-09-27",
+        "city": "香港",
+        "venue": "Kai Tak Stadium"
+      },
+      {
+        "date": "2025-09-28",
+        "city": "香港",
+        "venue": "Kai Tak Stadium"
+      },
+      {
+        "date": "2025-10-11",
+        "city": "塔科马",
+        "venue": "Tacoma Dome"
+      },
+      {
+        "date": "2025-10-16",
+        "city": "洛杉矶",
+        "venue": "BMO Stadium"
+      },
+      {
+        "date": "2025-10-17",
+        "city": "洛杉矶",
+        "venue": "BMO Stadium"
+      },
+      {
+        "date": "2025-10-21",
+        "city": "奥斯汀",
+        "venue": "Moody Center"
+      },
+      {
+        "date": "2025-10-22",
+        "city": "奥斯汀",
+        "venue": "Moody Center"
+      },
+      {
+        "date": "2025-10-26",
+        "city": "圣赖斯",
+        "venue": "Amerant Bank Arena"
+      },
+      {
+        "date": "2025-10-27",
+        "city": "圣赖斯",
+        "venue": "Amerant Bank Arena"
+      },
+      {
+        "date": "2025-10-29",
+        "city": "华盛顿",
+        "venue": "Capital One Arena"
+      },
+      {
+        "date": "2025-10-30",
+        "city": "华盛顿",
+        "venue": "Capital One Arena"
+      },
+      {
+        "date": "2025-11-27",
+        "city": "名古屋",
+        "venue": "Vantelin Dome Nagoya"
+      },
+      {
+        "date": "2025-11-29",
+        "city": "名古屋",
+        "venue": "Vantelin Dome"
+      },
+      {
+        "date": "2025-11-30",
+        "city": "名古屋",
+        "venue": "Vantelin Dome"
+      },
+      {
+        "date": "2025-12-04",
+        "city": "大阪",
+        "venue": "Kyocera Dome Osaka"
+      },
+      {
+        "date": "2025-12-06",
+        "city": "大阪",
+        "venue": "Kyocera Dome"
+      },
+      {
+        "date": "2025-12-07",
+        "city": "大阪",
+        "venue": "Kyocera Dome"
+      },
+      {
+        "date": "2025-12-11",
+        "city": "东京",
+        "venue": "Tokyo Dome"
+      },
+      {
+        "date": "2025-12-12",
+        "city": "东京",
+        "venue": "Tokyo Dome"
+      },
+      {
+        "date": "2025-12-20",
+        "city": "福冈",
+        "venue": "Fukuoka PayPay Dome"
+      },
+      {
+        "date": "2025-12-21",
+        "city": "福冈",
+        "venue": "Fukuoka PayPay Dome"
+      },
+      {
+        "date": "2026-02-28",
+        "city": "香港",
+        "venue": "Kai Tak Stadium"
+      },
+      {
+        "date": "2026-03-01",
+        "city": "香港",
+        "venue": "Kai Tak Stadium"
+      },
+      {
+        "date": "2026-03-07",
+        "city": "新加坡",
+        "venue": "National Stadium"
+      },
+      {
+        "date": "2026-03-14",
+        "city": "曼谷",
+        "venue": "Suphachalasai Stadium"
+      },
+      {
+        "date": "2026-03-15",
+        "city": "曼谷",
+        "venue": "Suphachalasai Stadium"
+      },
+      {
+        "date": "2026-03-21",
+        "city": "布拉干",
+        "venue": "Philippine Sports Stadium"
+      },
+      {
+        "date": "2026-04-04",
+        "city": "仁川",
+        "venue": "Incheon Asiad Main Stadium"
+      },
+      {
+        "date": "2026-04-05",
+        "city": "仁川",
+        "venue": "Incheon Asiad Main Stadium"
+      }
+    ],
+    "poster": "/images/live/concert/2025-NEW-Incheon.jpg",
+    "extraPoster": "/images/live/concert/2026-NEW-ENCORE-Incheon.gif",
+    "videoTour": "NEW_"
+  }
+]

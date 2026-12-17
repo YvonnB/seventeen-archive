@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { background: #F4F7FC; color: #1D1D1F; }
+
+/* thin scrollbars for horizontal sliders */
+.slider-scroll { scrollbar-width: thin; scrollbar-color: #92A8D1 transparent; }
+.slider-scroll::-webkit-scrollbar { height: 6px; }
+.slider-scroll::-webkit-scrollbar-thumb { background: #92A8D1; border-radius: 3px; }
+.slider-scroll::-webkit-scrollbar-track { background: transparent; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+/* Album-detail display fonts, keyed by album_themes.json "font".
+   Each stack falls back gracefully if Google Fonts is unreachable. */
+.font-album-pirata { font-family: "Pirata One", "Playfair Display", Georgia, serif; }
+.font-album-playfair { font-family: "Playfair Display", Didone, Georgia, "Times New Roman", serif; }
+.font-album-archivo { font-family: "Archivo", Inter, system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.font-album-bebas { font-family: "Bebas Neue", "Archivo", Inter, system-ui, sans-serif; letter-spacing: 0.04em; }
+.font-album-quicksand { font-family: "Quicksand", Inter, system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.font-album-caveat { font-family: "Caveat", "Quicksand", Inter, system-ui, sans-serif; }

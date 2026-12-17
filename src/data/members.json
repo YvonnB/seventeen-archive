@@ -1,0 +1,240 @@
+[
+  {
+    "id": "s-coups",
+    "name": "S.COUPS",
+    "nameFull": "S.COUPS 崔胜澈 최승철 S.COUPS (Choi Seungcheol)",
+    "birthday": "1995-08-08",
+    "role": "队长；Hip-Hop Team队长；Rapper",
+    "unitIds": [
+      "hip-hop-team",
+      "cxm"
+    ],
+    "image": "/images/pledis/profiles/scoups.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/175742505868c02da20a75f.jpg",
+    "bio": "SEVENTEEN队长兼Hip-Hop Team队长；2015年5月26日随团出道；Pledis/HYBE旗下",
+    "representativeSongs": [
+      "《VERY NICE》《HOT》",
+      "Hip-Hop Team《TRAUMA》"
+    ]
+  },
+  {
+    "id": "jeonghan",
+    "name": "JEONGHAN",
+    "nameFull": "JEONGHAN 尹净汉 윤정한 JEONGHAN (Yoon Jeonghan)",
+    "birthday": "1995-10-04",
+    "role": "Lead Vocalist",
+    "unitIds": [
+      "vocal-team",
+      "jxw",
+      "jxj"
+    ],
+    "image": "/images/pledis/profiles/jeonghan.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/17905832336aba21c1c6c2d.jpg",
+    "bio": "Vocal Team主唱；与WONWOO组成小分队JxW，2024年发行单曲专辑《THIS MAN》",
+    "representativeSongs": [
+      "JxW《THIS MAN》",
+      "《Don't Wanna Cry》"
+    ]
+  },
+  {
+    "id": "joshua",
+    "name": "JOSHUA",
+    "nameFull": "JOSHUA 洪知秀 홍지수 JOSHUA (Hong Jisoo)",
+    "birthday": "1995-12-30",
+    "role": "Lead Vocalist",
+    "unitIds": [
+      "vocal-team",
+      "jxj"
+    ],
+    "image": "/images/pledis/profiles/joshua.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/17905831976aba219d3c255.jpg",
+    "bio": "Vocal Team主唱；出生于美国洛杉矶；韩美双重背景",
+    "representativeSongs": [
+      "《2 MINUS 1》(Joshua & Vernon)",
+      "《Ready to love》"
+    ]
+  },
+  {
+    "id": "jun",
+    "name": "JUN",
+    "nameFull": "JUN 文俊辉 문준휘 JUN (Wen Junhui)",
+    "birthday": "1996-06-10",
+    "role": "Lead Dancer；Sub Vocalist",
+    "unitIds": [
+      "performance-team"
+    ],
+    "image": "/images/pledis/profiles/jun.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/17923959326ad5ca9c0e549.jpg",
+    "bio": "Performance Team领舞；出生于中国深圳；中韩双语活动",
+    "representativeSongs": [
+      "Solo《PSYCHO》",
+      "《Rock with you》"
+    ]
+  },
+  {
+    "id": "hoshi",
+    "name": "HOSHI",
+    "nameFull": "HOSHI 权顺荣 권순영 HOSHI (Kwon Soonyoung)",
+    "birthday": "1996-06-15",
+    "role": "Performance Team队长；Main Dancer；Lead Vocalist",
+    "unitIds": [
+      "performance-team",
+      "bss",
+      "hxw"
+    ],
+    "image": "/images/pledis/profiles/hoshi.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/1746763306681d7e2a5776d.jpg",
+    "bio": "Performance Team队长；BSS及HxW成员；以老虎形象著称，口号Horanghae",
+    "representativeSongs": [
+      "Solo《Spider》",
+      "HxW《STUPID IDIOT》",
+      "BSS《Fighting (파이팅 해야지)》"
+    ]
+  },
+  {
+    "id": "wonwoo",
+    "name": "WONWOO",
+    "nameFull": "WONWOO 全圆佑 전원우 WONWOO (Jeon Wonwoo)",
+    "birthday": "1996-07-17",
+    "role": "Lead Rapper",
+    "unitIds": [
+      "hip-hop-team",
+      "jxw"
+    ],
+    "image": "/images/pledis/profiles/wonwoo.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/1746763262681d7dfe3bdaa.jpg",
+    "bio": "Hip-Hop Team rapper；与JEONGHAN组成JxW",
+    "representativeSongs": [
+      "JxW《THIS MAN》",
+      "《Bittersweet》(Wonwoo & Mingyu, feat. Lee Hi)"
+    ]
+  },
+  {
+    "id": "woozi",
+    "name": "WOOZI",
+    "nameFull": "WOOZI 李知勋 이지훈 WOOZI (Lee Jihoon)",
+    "birthday": "1996-11-22",
+    "role": "Vocal Team队长；Lead Vocalist；Producer",
+    "unitIds": [
+      "vocal-team",
+      "hxw"
+    ],
+    "image": "/images/pledis/profiles/woozi.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/1746763280681d7e103f606.jpg",
+    "bio": "Vocal Team队长兼团体主要制作人；HxW成员",
+    "representativeSongs": [
+      "Solo《Ruby》",
+      "HxW《STUPID IDIOT》",
+      "制作《VERY NICE》《Don't Wanna Cry》等"
+    ]
+  },
+  {
+    "id": "the-8",
+    "name": "THE 8",
+    "nameFull": "THE 8 徐明浩 서명호 THE 8 (Xu Minghao)",
+    "birthday": "1997-11-07",
+    "role": "Lead Dancer；Sub Vocalist",
+    "unitIds": [
+      "performance-team",
+      "v8"
+    ],
+    "image": "/images/pledis/profiles/the8.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/17812657656a2bf565cce87.png",
+    "bio": "Performance Team领舞；出生于中国鞍山；擅长现代舞与武术元素；与VERNON组成小分队V8，2026-06-29发行迷你1辑《V8》",
+    "representativeSongs": [
+      "Solo《Side By Side》",
+      "《Left & Right》"
+    ]
+  },
+  {
+    "id": "mingyu",
+    "name": "MINGYU",
+    "nameFull": "MINGYU 金珉奎 김민규 MINGYU (Kim Mingyu)",
+    "birthday": "1997-04-06",
+    "role": "Lead Rapper",
+    "unitIds": [
+      "hip-hop-team",
+      "cxm"
+    ],
+    "image": "/images/pledis/profiles/mingyu.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/175742507568c02db3aad03.jpg",
+    "bio": "Hip-Hop Team rapper；BONGBONGEE形象创作者",
+    "representativeSongs": [
+      "《Bittersweet》(Wonwoo & Mingyu)",
+      "《Super》"
+    ]
+  },
+  {
+    "id": "dk",
+    "name": "DK",
+    "nameFull": "DK 李硕珉 이석민 DK (Lee Seokmin)",
+    "birthday": "1997-02-18",
+    "role": "Main Vocalist",
+    "unitIds": [
+      "vocal-team",
+      "bss",
+      "dxs"
+    ],
+    "image": "/images/pledis/profiles/dk.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/1766552552694b73e829877.jpg",
+    "bio": "Vocal Team主唱；BSS成员；音乐剧演员经历",
+    "representativeSongs": [
+      "BSS《Fighting (파이팅 해야지)》《Just do it (거침없이)》",
+      "《God of Music》"
+    ]
+  },
+  {
+    "id": "seungkwan",
+    "name": "SEUNGKWAN",
+    "nameFull": "SEUNGKWAN 夫胜宽 부승관 SEUNGKWAN (Boo Seungkwan)",
+    "birthday": "1998-01-16",
+    "role": "Main Vocalist",
+    "unitIds": [
+      "vocal-team",
+      "bss",
+      "dxs"
+    ],
+    "image": "/images/pledis/profiles/seungkwan.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/1766552631694b743726313.jpg",
+    "bio": "Vocal Team主唱；BSS成员；综艺活跃",
+    "representativeSongs": [
+      "BSS《Fighting (파이팅 해야지)》《Just do it (거침없이)》",
+      "《God of Music》"
+    ]
+  },
+  {
+    "id": "vernon",
+    "name": "VERNON",
+    "nameFull": "VERNON 崔韩率 최한솔 VERNON (Choi Hansol)",
+    "birthday": "1998-02-18",
+    "role": "Main Rapper",
+    "unitIds": [
+      "hip-hop-team",
+      "v8"
+    ],
+    "image": "/images/pledis/profiles/vernon.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/17812657536a2bf55903bac.png",
+    "bio": "Hip-Hop Team主rapper；出生于美国纽约；韩美双重背景；与THE 8组成小分队V8，2026-06-29发行迷你1辑《V8》",
+    "representativeSongs": [
+      "《2 MINUS 1》(Joshua & Vernon)",
+      "Solo Mixtape《Black Eye》"
+    ]
+  },
+  {
+    "id": "dino",
+    "name": "DINO",
+    "nameFull": "DINO 李灿 이찬 DINO (Lee Chan)",
+    "birthday": "1999-02-11",
+    "role": "Main Dancer；Sub Vocalist；忙内",
+    "unitIds": [
+      "performance-team"
+    ],
+    "image": "/images/pledis/profiles/dino.webp",
+    "imageSourceUrl": "https://www.pledis.co.kr/resources/_data/file/bbsData/17901687546ab3ceb2f2b24.jpg",
+    "bio": "Performance Team主舞；队内忙内",
+    "representativeSongs": [
+      "Solo《Wait》",
+      "《Super》"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+node_modules/
+.npm-cache/
+.next/
+out/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+.venv/
+data/~$*.xlsx
+qa/
+.chrome-profile*/
+assets/pledis-originals/
+album-covers-named/

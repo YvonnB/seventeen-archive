@@ -1,0 +1,524 @@
+[
+  {
+    "unitId": "bss",
+    "name": "BSS SPECIAL OFFLINE EVENT “RUNNING TIME: Run to Andromeda”",
+    "kind": "Fan Party",
+    "city": "首尔",
+    "date": "2023-02-12",
+    "venue": "未公开（抽奖制，仅通知中奖者）",
+    "source": "https://weverse.io/seventeen/notice/12315?hl=ja"
+  },
+  {
+    "unitId": "bss",
+    "name": "BSS TELEPARTY SPECIAL FAN PARTY [To Andromeda in CBZ]",
+    "kind": "Fan Party",
+    "city": "首尔",
+    "date": "2025-01-12",
+    "venue": "CG Art Hall",
+    "source": "https://weverse.io/seventeen/notice/24502"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "首尔",
+    "date": "2025-07-11",
+    "venue": "Jamsil Indoor Stadium",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "首尔",
+    "date": "2025-07-12",
+    "venue": "Jamsil Indoor Stadium",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "首尔",
+    "date": "2025-07-13",
+    "venue": "Jamsil Indoor Stadium",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "釜山",
+    "date": "2025-07-19",
+    "venue": "Busan Sajik Gymnasium",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "釜山",
+    "date": "2025-07-20",
+    "venue": "Busan Sajik Gymnasium",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "台北 / 桃园",
+    "date": "2025-07-26",
+    "venue": "NTSU Arena（国立体育大学综合体育馆，位于桃园）",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "台北 / 桃园",
+    "date": "2025-07-27",
+    "venue": "NTSU Arena（国立体育大学综合体育馆，位于桃园）",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "横滨",
+    "date": "2025-08-06",
+    "venue": "K-Arena Yokohama",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "横滨",
+    "date": "2025-08-07",
+    "venue": "K-Arena Yokohama",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "光州",
+    "date": "2025-08-23",
+    "venue": "Gwangju Women's University Universiade Gymnasium",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "hxw",
+    "name": "HOSHI X WOOZI FAN CONCERT [WARNING]",
+    "kind": "Fan Concert",
+    "city": "光州",
+    "date": "2025-08-24",
+    "venue": "Gwangju Women's University Universiade Gymnasium",
+    "source": "https://en.wikipedia.org/wiki/Warning_Tour"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "仁川",
+    "date": "2026-01-23",
+    "venue": "Inspire Arena",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "仁川",
+    "date": "2026-01-24",
+    "venue": "Inspire Arena",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "仁川",
+    "date": "2026-01-25",
+    "venue": "Inspire Arena",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "名古屋",
+    "date": "2026-01-31",
+    "venue": "IG Arena",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "名古屋",
+    "date": "2026-02-01",
+    "venue": "IG Arena",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "千叶",
+    "date": "2026-02-05",
+    "venue": "Makuhari Messe",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "千叶",
+    "date": "2026-02-06",
+    "venue": "Makuhari Messe",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "釜山",
+    "date": "2026-02-13",
+    "venue": "BEXCO",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "釜山",
+    "date": "2026-02-14",
+    "venue": "BEXCO",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "高雄",
+    "date": "2026-04-25",
+    "venue": "Kaohsiung Arena",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "cxm",
+    "name": "CxM [DOUBLE UP] LIVE PARTY",
+    "kind": "演唱会",
+    "city": "高雄",
+    "date": "2026-04-26",
+    "venue": "Kaohsiung Arena",
+    "source": "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS Serenade SPECIAL FAN PARTY",
+    "kind": "Fan Party",
+    "city": "首尔",
+    "date": "2026-01-18",
+    "venue": "CG Art Hall",
+    "source": "https://weverse.io/seventeen/notice/32584"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "仁川",
+    "date": "2026-04-17",
+    "venue": "Inspire Arena",
+    "source": "https://en.wikipedia.org/wiki/DK_X_Seungkwan"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "仁川",
+    "date": "2026-04-18",
+    "venue": "Inspire Arena",
+    "source": "https://en.wikipedia.org/wiki/DK_X_Seungkwan"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "仁川",
+    "date": "2026-04-19",
+    "venue": "Inspire Arena",
+    "source": "https://en.wikipedia.org/wiki/DK_X_Seungkwan"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "千叶",
+    "date": "2026-04-29",
+    "venue": "Makuhari Messe",
+    "source": "https://en.wikipedia.org/wiki/DK_X_Seungkwan"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "千叶",
+    "date": "2026-04-30",
+    "venue": "Makuhari Messe",
+    "source": "https://en.wikipedia.org/wiki/DK_X_Seungkwan"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "大邱",
+    "date": "2026-05-30",
+    "venue": "EXCO East Wing Hall",
+    "source": "https://en.wikipedia.org/wiki/DK_X_Seungkwan"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "大邱",
+    "date": "2026-05-31",
+    "venue": "EXCO East Wing Hall",
+    "source": "https://en.wikipedia.org/wiki/DK_X_Seungkwan"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "澳门",
+    "date": "2026-06-06",
+    "venue": "The Venetian Arena",
+    "source": "https://en.wikipedia.org/wiki/DK_X_Seungkwan"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "澳门",
+    "date": "2026-06-07",
+    "venue": "The Venetian Arena",
+    "source": "https://weverse.io/seventeen/notice/35887"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "高雄",
+    "date": "2026-07-24",
+    "venue": "Kaohsiung Arena",
+    "source": "https://weverse.io/seventeen/notice/35887"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "高雄",
+    "date": "2026-07-25",
+    "venue": "Kaohsiung Arena",
+    "source": "https://en.wikipedia.org/wiki/DK_X_Seungkwan"
+  },
+  {
+    "unitId": "dxs",
+    "name": "DxS [SERENADE] ON STAGE",
+    "kind": "演唱会",
+    "city": "高雄",
+    "date": "2026-07-26",
+    "venue": "Kaohsiung Arena",
+    "source": "https://weverse.io/seventeen/notice/35887"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JxJ DREAMSCAPE SPECIAL FAN PARTY [THE 1995 BLEND]",
+    "kind": "Fan Party",
+    "city": "首尔",
+    "date": "2026-11-08",
+    "venue": "Seoul Women's University Auditorium",
+    "source": "https://weverse.io/seventeen/notice/39312"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "仁川",
+    "date": "2026-10-30",
+    "venue": "Inspire Arena",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "仁川",
+    "date": "2026-10-31",
+    "venue": "Inspire Arena",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "仁川",
+    "date": "2026-11-01",
+    "venue": "Inspire Arena",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "埼玉",
+    "date": "2026-11-21",
+    "venue": "Belluna Dome",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "埼玉",
+    "date": "2026-11-22",
+    "venue": "Belluna Dome",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "澳门",
+    "date": "2026-12-11",
+    "venue": "Galaxy Arena",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "澳门",
+    "date": "2026-12-12",
+    "venue": "Galaxy Arena",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "台北",
+    "date": "2027-01-09",
+    "venue": "Taipei Arena",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "台北",
+    "date": "2027-01-10",
+    "venue": "Taipei Arena",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "横滨",
+    "date": "2027-01-13",
+    "venue": "K-Arena Yokohama",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "横滨",
+    "date": "2027-01-14",
+    "venue": "K-Arena Yokohama",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "釜山",
+    "date": "2027-01-30",
+    "venue": "BEXCO",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "釜山",
+    "date": "2027-01-31",
+    "venue": "BEXCO",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "香港",
+    "date": "2027-02-20",
+    "venue": "AsiaWorld-Arena",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "jxj",
+    "name": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+    "kind": "演唱会",
+    "city": "香港",
+    "date": "2027-02-21",
+    "venue": "AsiaWorld-Arena",
+    "source": "https://en.wikipedia.org/wiki/Jeonghan_X_Joshua"
+  },
+  {
+    "unitId": "v8",
+    "name": "2026 VERNON THE 8 [V8] LIVE",
+    "kind": "演唱会",
+    "city": "高阳",
+    "date": "2026-07-11",
+    "venue": "KINTEX Exhibition Center 1, Hall 1",
+    "source": "https://en.wikipedia.org/wiki/V8_(duo)"
+  },
+  {
+    "unitId": "v8",
+    "name": "2026 VERNON THE 8 [V8] LIVE",
+    "kind": "演唱会",
+    "city": "高阳",
+    "date": "2026-07-12",
+    "venue": "KINTEX Exhibition Center 1, Hall 1",
+    "source": "https://en.wikipedia.org/wiki/V8_(duo)"
+  },
+  {
+    "unitId": "v8",
+    "name": "2026 VERNON THE 8 [V8] LIVE",
+    "kind": "演唱会",
+    "city": "香港",
+    "date": "2026-07-17",
+    "venue": "AsiaWorld-Expo, Hall 10",
+    "source": "https://weverse.io/seventeen/notice/36562"
+  },
+  {
+    "unitId": "v8",
+    "name": "2026 VERNON THE 8 [V8] LIVE",
+    "kind": "演唱会",
+    "city": "香港",
+    "date": "2026-07-18",
+    "venue": "AsiaWorld-Expo, Hall 10",
+    "source": "https://weverse.io/seventeen/notice/36562"
+  },
+  {
+    "unitId": "v8",
+    "name": "2026 VERNON THE 8 [V8] LIVE",
+    "kind": "演唱会",
+    "city": "香港",
+    "date": "2026-07-19",
+    "venue": "AsiaWorld-Expo, Hall 10",
+    "source": "https://weverse.io/seventeen/notice/36562"
+  }
+]
