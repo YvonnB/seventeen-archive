@@ -311,6 +311,9 @@ export function albumBg(a: Album): string {
  *  Excel conversion script does not overwrite that file. */
 export type AlbumTheme = {
   bg: string;
+  /** Optional same-family gradient (CSS background value); bg remains the
+   *  representative colour used for nav light/dark detection. */
+  bgGradient?: string;
   fg: string;
   accent?: string;
   font: "pirata" | "playfair" | "archivo" | "bebas" | "quicksand" | "caveat";

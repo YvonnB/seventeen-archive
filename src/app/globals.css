@@ -2,8 +2,8 @@
 @tailwind components;
 @tailwind utilities;
 
-html { scroll-behavior: smooth; }
-body { background: #F4F7FC; color: #1D1D1F; }
+html { scroll-behavior: smooth; overflow-x: clip; }
+body { background: #F4F7FC; color: #1D1D1F; overflow-x: clip; }
 
 /* thin scrollbars for horizontal sliders */
 .slider-scroll { scrollbar-width: thin; scrollbar-color: #92A8D1 transparent; }

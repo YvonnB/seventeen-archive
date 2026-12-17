@@ -9,8 +9,8 @@ import Img from "./Img";
 
 export function SectionHead({ title, en, sub }: { title: string; en?: string; sub?: string }) {
   return (
-    <div className="mb-8 text-center">
-      <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+    <div className="mb-6 max-w-full text-center sm:mb-8">
+      <h2 className="break-words text-3xl font-bold tracking-tight sm:text-4xl">
         {title}
         {en && <span className="ml-3 font-sans text-xl font-semibold text-muted">{en}</span>}
       </h2>
@@ -24,7 +24,7 @@ export function AlbumCard({ album, wide }: { album: Album; wide?: boolean }) {
   return (
     <Link
       href={`/music/${album.id}/`}
-      className={`group block shrink-0 snap-start ${wide ? "w-full" : "w-[220px]"}`}
+      className={`group block shrink-0 snap-start ${wide ? "w-full" : "w-[min(220px,72vw)] sm:w-[220px]"}`}
     >
       <div className="overflow-hidden rounded-2xl bg-white shadow-sm transition group-hover:shadow-md">
         <Img src={cover} alt={album.title} className="aspect-square w-full object-cover" />
@@ -116,11 +116,11 @@ export function VideoCard({ video }: { video: Video }) {
     </div>
   );
   return href ? (
-    <a href={href} target="_blank" rel="noreferrer" className="group block w-[300px] shrink-0 snap-start">
+    <a href={href} target="_blank" rel="noreferrer" className="group block w-[min(300px,calc(100vw-3rem))] shrink-0 snap-start sm:w-[300px]">
       {inner}
     </a>
   ) : (
-    <div className="group block w-[300px] shrink-0 snap-start">{inner}</div>
+    <div className="group block w-[min(300px,calc(100vw-3rem))] shrink-0 snap-start sm:w-[300px]">{inner}</div>
   );
 }
 
@@ -171,7 +171,7 @@ export function VarietyCover({ item, large }: { item: Variety; large?: boolean }
  */
 export function VarietyCard({ item }: { item: Variety }) {
   return (
-    <div className="group block w-[300px] shrink-0 snap-start overflow-hidden rounded-2xl bg-white shadow-sm transition group-hover:shadow-md">
+    <div className="group block w-[min(300px,calc(100vw-3rem))] shrink-0 snap-start overflow-hidden rounded-2xl bg-white shadow-sm transition group-hover:shadow-md sm:w-[300px]">
       <Link
         href={`/variety/${varietySlug(item)}/`}
         aria-label={`放大播放 ${item.title}`}
@@ -224,7 +224,7 @@ export function VarietyCard({ item }: { item: Variety }) {
 
 export function MerchCard({ item }: { item: Merch }) {
   return (
-    <div className="w-[260px] shrink-0 snap-start overflow-hidden rounded-2xl bg-white shadow-sm">
+    <div className="w-[min(260px,calc(100vw-3rem))] shrink-0 snap-start overflow-hidden rounded-2xl bg-white shadow-sm sm:w-[260px]">
       <Img src={item.image} alt={item.name} className="aspect-square w-full object-cover" />
       <div className="p-3">
         <p className="line-clamp-2 font-semibold">{item.name}</p>

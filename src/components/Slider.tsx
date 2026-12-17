@@ -80,21 +80,21 @@ export default function Slider({
 
   return (
     <div
-      className="relative"
+      className="relative w-full min-w-0 max-w-full overflow-hidden"
       onMouseEnter={() => { hoverRef.current = true; }}
       onMouseLeave={() => { hoverRef.current = false; }}
     >
       <div
         ref={ref}
         onScroll={update}
-        className="slider-scroll flex gap-4 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-2"
+        className="slider-scroll flex w-full min-w-0 max-w-full gap-4 overflow-x-auto overscroll-x-contain scroll-smooth snap-x snap-mandatory pb-2"
         role="region"
         aria-label={label || "slider"}
       >
         {children}
       </div>
-      <div className="mt-3 flex items-center justify-between">
-        <div className="flex items-center gap-2">
+      <div className="mt-3 flex min-w-0 items-center justify-between gap-3">
+        <div className="flex shrink-0 items-center gap-2">
           <button
             type="button"
             aria-label="previous"
@@ -115,7 +115,7 @@ export default function Slider({
             {page + 1} / {pages}
           </span>
         </div>
-        <div className="flex gap-1.5">
+        <div className="flex min-w-0 flex-wrap justify-end gap-1.5 overflow-hidden">
           {Array.from({ length: pages }).map((_, i) => (
             <button
               key={i}

@@ -33,21 +33,31 @@ export default function Home() {
   const homeMerch = merch.slice(0, 12);
 
   return (
-    <div data-main-scroller className="-mt-16 h-[100svh] snap-y snap-proximity overflow-y-auto">
+    <div data-main-scroller className="-mt-16 h-[100svh] w-full max-w-full snap-y snap-proximity overflow-x-hidden overflow-y-auto">
       {/* Hero: SPILL THE FEELS sea image only — no big text, no copy, no buttons.
           Fills the first snap screen and extends under the transparent nav
           (-mt-16 cancels main's pt-16); crop from the top only so the bottom
-          text stays whole. data-nav-theme="dark" makes the nav text white. */}
-      <section id="hero" data-nav-theme="dark" className="relative h-full w-full snap-start overflow-hidden bg-[#71A5B2]">
+          text stays whole. data-nav-theme="dark" makes the nav text white.
+          Mobile portrait: the 2500x1837 landscape image would lose the
+          members at both edges under object-cover, so below sm it is shown
+          whole (object-contain, full width) centred in the screen, with the
+          letterbox filled by a sea-to-sand gradient sampled from the image
+          edges (deeper teal at the very top keeps the white nav readable).
+          sm and up keep the exact desktop cover/bottom-aligned behaviour. */}
+      <section
+        id="hero"
+        data-nav-theme="dark"
+        className="relative h-full w-full snap-start overflow-hidden bg-[linear-gradient(180deg,#5E8B96_0%,#8FAEB4_30%,#A99681_72%,#9C8770_100%)] sm:bg-none sm:bg-[#71A5B2]"
+      >
         <img
           src={asset("/images/hero-sea.jpg")}
           alt="SEVENTEEN — SPILL THE FEELS"
-          className="absolute inset-0 h-full w-full object-cover object-[50%_100%]"
+          className="absolute inset-0 h-full w-full object-contain sm:object-cover sm:object-[50%_100%]"
         />
       </section>
 
       {/* Teams */}
-      <section className="mx-auto flex min-h-full max-w-7xl snap-start flex-col justify-center px-4 py-20 sm:px-6">
+      <section className="mx-auto flex min-h-full w-full min-w-0 max-w-7xl snap-start flex-col justify-center px-4 py-12 sm:px-6 sm:py-20">
         <SectionHead title="Teams" en="分队" sub="3 个固定分队 · 13 人" />
         <div className="grid gap-4 sm:grid-cols-3">
           {units.filter((u) => u.type === "fixed").map((u) => {
@@ -58,7 +68,7 @@ export default function Home() {
               <Link
                 key={u.id}
                 href={`/units/${u.id}/`}
-                className="relative flex min-h-[200px] flex-col items-center justify-center overflow-hidden rounded-2xl bg-serenityCard p-10 text-center shadow-sm transition hover:shadow-md sm:min-h-[320px] sm:p-12"
+                className="relative flex min-h-[180px] flex-col items-center justify-center overflow-hidden rounded-2xl bg-serenityCard p-6 sm:p-10 text-center shadow-sm transition hover:shadow-md sm:min-h-[320px] sm:p-12"
               >
                 {/* Card background = detail-page backdrop: member photos in
                     equal strips at 40% opacity under a light wash. */}
@@ -79,8 +89,8 @@ export default function Home() {
       </section>
 
       {/* Albums — all 48, newest first; auto-slide OFF (it once swallowed clicks) */}
-      <section className="flex min-h-full snap-start flex-col justify-center bg-white py-20">
-        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6">
+      <section className="flex min-h-full w-full min-w-0 snap-start flex-col justify-center overflow-hidden bg-white py-12 sm:py-20">
+        <div className="mx-auto w-full min-w-0 max-w-7xl px-4 sm:px-6">
           <SectionHead title="全部专辑" en="Albums" sub="48 张 · 2015–2026" />
           <Slider auto={false} label="all albums">
             {albumsByDate.map((a) => <AlbumCard key={a.id} album={a} />)}
@@ -94,7 +104,7 @@ export default function Home() {
       </section>
 
       {/* Members — all 13; section grows past one screen if needed, snaps to its top */}
-      <section className="mx-auto flex min-h-full max-w-7xl snap-start flex-col justify-center px-4 py-20 sm:px-6">
+      <section className="mx-auto flex min-h-full w-full min-w-0 max-w-7xl snap-start flex-col justify-center px-4 py-12 sm:px-6 sm:py-20">
         <SectionHead title="Members" en="成员" sub="13 人" />
         <MemberRows members={members} />
         <div className="mt-6 text-center">
@@ -103,8 +113,8 @@ export default function Home() {
       </section>
 
       {/* MV preview */}
-      <section className="flex min-h-full snap-start flex-col justify-center bg-white py-20">
-        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6">
+      <section className="flex min-h-full w-full min-w-0 snap-start flex-col justify-center overflow-hidden bg-white py-12 sm:py-20">
+        <div className="mx-auto w-full min-w-0 max-w-7xl px-4 sm:px-6">
           <SectionHead title="Music Video" en="MV" sub={`${mvFeed.length} 支`} />
           <Slider label="mv preview">
             {mvFeed.slice(0, 12).map((v) => <VideoCard key={v.id} video={v} />)}
@@ -116,7 +126,7 @@ export default function Home() {
       </section>
 
       {/* GOING */}
-      <section className="mx-auto flex min-h-full max-w-7xl snap-start flex-col justify-center px-4 py-20 sm:px-6">
+      <section className="mx-auto flex min-h-full w-full min-w-0 max-w-7xl snap-start flex-col justify-center px-4 py-12 sm:px-6 sm:py-20">
         <SectionHead title="GOING SEVENTEEN" en="综艺" sub={`${going.length} 期 · 2017–2026`} />
         {goingYears.map((y) => (
           <div key={y} className="mb-8">
@@ -134,8 +144,8 @@ export default function Home() {
       </section>
 
       {/* MINITEEN */}
-      <section className="flex min-h-full snap-start flex-col justify-center bg-white py-20">
-        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6">
+      <section className="flex min-h-full w-full min-w-0 snap-start flex-col justify-center overflow-hidden bg-white py-12 sm:py-20">
+        <div className="mx-auto w-full min-w-0 max-w-7xl px-4 sm:px-6">
           <SectionHead title="MINITEEN" sub="13 个角色" />
           <Link href="/miniteen/" className="block overflow-hidden rounded-2xl">
             <img src={asset("/images/miniteen-group.png")} alt="MINITEEN — 13 characters" className="w-full object-cover" />
@@ -151,10 +161,10 @@ export default function Home() {
       </section>
 
       {/* Concerts + Carat Land, two columns */}
-      <section className="mx-auto flex min-h-full max-w-7xl snap-start flex-col justify-center px-4 py-20 sm:px-6">
+      <section className="mx-auto flex min-h-full w-full min-w-0 max-w-7xl snap-start flex-col justify-center px-4 py-12 sm:px-6 sm:py-20">
         <SectionHead title="演唱会与克拉岛" en="Concert & Carat Land" />
         <div className="grid gap-4 md:grid-cols-2">
-          <Link href="/concerts/" className="flex min-h-[220px] flex-col items-start justify-center rounded-2xl bg-serenityCard p-10 sm:min-h-[280px]">
+          <Link href="/concerts/" className="flex min-h-[190px] flex-col items-start justify-center rounded-2xl bg-serenityCard p-6 sm:p-10 sm:min-h-[280px]">
             <h3 className="text-2xl font-bold">Concert 演唱会</h3>
             <p className="mt-2 text-sm text-muted">{tourCount} 个巡演 · {tourShows} 场 · 独立/线上 {otherShows} 场 · 小分队演唱会 {unitShowCount} 场</p>
             <p className="mt-4 text-sm leading-relaxed text-muted">
@@ -164,7 +174,7 @@ export default function Home() {
               按巡演浏览 <ArrowRight size={14} />
             </span>
           </Link>
-          <Link href="/caratland/" className="flex min-h-[220px] flex-col items-start justify-center rounded-2xl bg-roseBg p-10 sm:min-h-[280px]">
+          <Link href="/caratland/" className="flex min-h-[190px] flex-col items-start justify-center rounded-2xl bg-roseBg p-6 sm:p-10 sm:min-h-[280px]">
             <h3 className="text-2xl font-bold">Carat Land 克拉岛</h3>
             <p className="mt-2 text-sm text-muted">10 届 · 2017–2026</p>
             <p className="mt-4 text-sm leading-relaxed text-muted">
@@ -178,8 +188,8 @@ export default function Home() {
       </section>
 
       {/* Merch */}
-      <section className="flex min-h-full snap-start flex-col justify-center bg-white py-20">
-        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6">
+      <section className="flex min-h-full w-full min-w-0 snap-start flex-col justify-center overflow-hidden bg-white py-12 sm:py-20">
+        <div className="mx-auto w-full min-w-0 max-w-7xl px-4 sm:px-6">
           <SectionHead title="Merch" en="周边" sub={`${merch.length} 件`} />
           <Slider label="merch">
             {homeMerch.map((m) => <MerchCard key={m.id} item={m} />)}
@@ -191,7 +201,7 @@ export default function Home() {
       </section>
 
       {/* Stages */}
-      <section className="mx-auto flex min-h-full max-w-7xl snap-start flex-col justify-center px-4 py-20 sm:px-6">
+      <section className="mx-auto flex min-h-full w-full min-w-0 max-w-7xl snap-start flex-col justify-center px-4 py-12 sm:px-6 sm:py-20">
         <SectionHead title="Music Show Stages" en="打歌舞台" />
         <Slider label="stages">
           {stages.map((v) => <VideoCard key={v.id} video={v} />)}

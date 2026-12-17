@@ -1,5 +1,5 @@
 {
-  "_说明": "专辑详情页主题：bg 背景色 / fg 文字色 / accent 点缀色 / font 展示字体（pirata 哥特、playfair 优雅衬线、archivo 现代粗体、bebas 窄体大写、quicksand 圆润、caveat 手写）/ description 介绍段（可选）。改完保存后重新构建即可；此文件手工维护，Excel 转换脚本不会覆盖它。",
+  "_说明": "专辑详情页主题：bg 背景色 / bgGradient 同色系渐变（可选，bg 仍为导航明暗判断的代表色）/ fg 文字色 / accent 点缀色 / font 展示字体（pirata 哥特、playfair 优雅衬线、archivo 现代粗体、bebas 窄体大写、quicksand 圆润、caveat 手写）/ description 介绍段（可选）。背景色尽量取自专辑封面主色并柔和化；改完保存后重新构建即可；此文件手工维护，Excel 转换脚本不会覆盖它。",
   "themes": {
     "17-carat": {
       "bg": "#F7CAC9",
@@ -203,10 +203,12 @@
       "font": "playfair"
     },
     "spill-the-feels": {
-      "bg": "#7FB3C8",
-      "fg": "#0F2E3D",
-      "accent": "#1D5A73",
-      "font": "archivo"
+      "bg": "#B45309",
+      "fg": "#FFFFFF",
+      "accent": "#C6F6C5",
+      "font": "archivo",
+      "bgGradient": "linear-gradient(35deg, #8F4B00 0%, #B45309 52%, #F59E0B 100%)",
+      "description": "12TH MINI ALBUM is the final album featuring the full group before SEVENTEEN enters their hiatus for military service."
     },
     "shohikigen": {
       "bg": "#E6DCC8",
@@ -258,16 +260,18 @@
       "font": "playfair"
     },
     "tiny-light": {
-      "bg": "#F3EDE2",
-      "fg": "#3A3428",
-      "accent": "#947649",
-      "font": "caveat"
+      "bg": "#C9D2F2",
+      "fg": "#252B4A",
+      "accent": "#66539E",
+      "font": "caveat",
+      "bgGradient": "linear-gradient(160deg, #AEBBF0 0%, #C9D2F2 55%, #E3E8FA 100%)"
     },
     "feel-me": {
-      "bg": "#F9E3E3",
-      "fg": "#4A2C2C",
-      "accent": "#B26473",
-      "font": "caveat"
+      "bg": "#E9DDF2",
+      "fg": "#3B2A4A",
+      "accent": "#9E3D63",
+      "font": "caveat",
+      "bgGradient": "linear-gradient(160deg, #D9C7EF 0%, #F2DDE4 58%, #DDEEE8 100%)"
     },
     "board": {
       "bg": "#F6E3B4",
@@ -276,9 +280,9 @@
       "font": "archivo"
     },
     "one-spotify-singles": {
-      "bg": "#121212",
-      "fg": "#FFFFFF",
-      "accent": "#1DB954",
+      "bg": "#E8E8E6",
+      "fg": "#1D1D1F",
+      "accent": "#147A3D",
       "font": "archivo"
     },
     "dreamscape": {

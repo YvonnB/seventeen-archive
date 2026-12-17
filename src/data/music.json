@@ -476,12 +476,12 @@
       "title": "Where love passed",
       "releaseDate": "2025-07-14",
       "type": "",
-      "titleTrack": "",
+      "titleTrack": "Where love passed",
       "owner": "团体",
       "appleMusic": "https://music.apple.com/jp/album/1824608406",
       "spotify": "",
       "cover": "/images/albums/jp-where-love-passed.webp",
-      "note": "新增行（v14，来源 JP_ALBUM_COVER_MAP.md）：DIGITAL SINGLE，1 首，曲名待核验；TBS 日剧《初恋DOGs》主题曲；数字单曲，无实体 CD；Apple Music JP：https://music.apple.com/jp/album/1824608406"
+      "note": "新增行（v14，来源 JP_ALBUM_COVER_MAP.md）：DIGITAL SINGLE，1 首；TBS 日剧《初恋DOGs》主题曲，日文曲名「愛が通り過ぎた跡」；数字单曲，无实体 CD；Apple Music JP：https://music.apple.com/jp/album/1824608406；【v29】主打曲/收录曲由“待核验”补齐为 Where love passed（单曲本身，2026-12-17 核实）"
     },
     {
       "id": "wait",
@@ -533,12 +533,12 @@
       "title": "Tiny Light",
       "releaseDate": "2026-02-27",
       "type": "",
-      "titleTrack": "",
+      "titleTrack": "Tiny Light",
       "owner": "团体",
       "appleMusic": "https://music.apple.com/jp/album/1877599751",
       "spotify": "",
       "cover": "/images/albums/jp-tiny-light.webp",
-      "note": "新增行（v14，来源 JP_ALBUM_COVER_MAP.md）：DIGITAL SINGLE，1 首，曲名待核验；数字单曲；官方日本站 2026.02.27 配信；Apple Music JP：https://music.apple.com/jp/album/1877599751"
+      "note": "新增行（v14，来源 JP_ALBUM_COVER_MAP.md）：DIGITAL SINGLE，1 首；Netflix 动画《BEASTARS FINAL SEASON》Part 2 片尾曲；数字单曲；官方日本站 2026.02.27 配信；Apple Music JP：https://music.apple.com/jp/album/1877599751；【v29】主打曲/收录曲由“待核验”补齐为 Tiny Light（单曲本身，2026-12-17 核实）"
     },
     {
       "id": "feel-me",
@@ -3706,6 +3706,18 @@
       "linksFromAlbum": true
     },
     {
+      "id": "where-love-passed--where-love-passed",
+      "title": "Where love passed",
+      "albumId": "where-love-passed",
+      "albumTitle": "Where love passed",
+      "releaseDate": "2025-07-14",
+      "isTitleTrack": true,
+      "trackNo": 1,
+      "appleMusic": "https://music.apple.com/jp/album/1824608406",
+      "spotify": "",
+      "linksFromAlbum": true
+    },
+    {
       "id": "wait--wait",
       "title": "Wait",
       "albumId": "wait",
@@ -3899,6 +3911,18 @@
       "unitIds": [
         "dxs"
       ]
+    },
+    {
+      "id": "tiny-light--tiny-light",
+      "title": "Tiny Light",
+      "albumId": "tiny-light",
+      "albumTitle": "Tiny Light",
+      "releaseDate": "2026-02-27",
+      "isTitleTrack": true,
+      "trackNo": 1,
+      "appleMusic": "https://music.apple.com/jp/album/1877599751",
+      "spotify": "",
+      "linksFromAlbum": true
     },
     {
       "id": "feel-me--feel-me",

@@ -51,15 +51,15 @@ export default async function AlbumDetail({ params }: { params: Promise<{ id: st
     <>
     <div
       data-nav-theme={darkBg ? "dark" : "light"}
-      style={{ backgroundColor: theme.bg, color: theme.fg }}
-      className="-mt-16 min-h-screen"
+      style={{ background: theme.bgGradient || theme.bg, color: theme.fg }}
+      className="-mt-16 sm:min-h-screen"
     >
-      <div className="mx-auto max-w-6xl px-5 pb-20 pt-28 sm:px-8">
+      <div className="mx-auto max-w-6xl px-5 pb-10 pt-24 sm:px-8 sm:pb-20 sm:pt-28">
         <Link href="/music/" className="text-sm font-semibold opacity-70 hover:opacity-100">
           ← 全部专辑
         </Link>
 
-        <div className="mt-8 grid gap-10 lg:grid-cols-[1fr_460px] lg:gap-16">
+        <div className="mt-6 grid gap-8 sm:mt-8 lg:grid-cols-[1fr_460px] lg:gap-16">
           {/* Left: title, description, tracklist */}
           <div className="order-2 lg:order-1">
             <p className="text-sm font-semibold tracking-widest opacity-60">
@@ -83,7 +83,7 @@ export default async function AlbumDetail({ params }: { params: Promise<{ id: st
               </p>
             )}
 
-            <h2 className="mb-4 mt-10 text-sm font-semibold tracking-widest opacity-60">
+            <h2 className="mb-3 mt-8 text-sm font-semibold tracking-widest opacity-60 sm:mb-4 sm:mt-10">
               TRACKLIST · {tracks.length} 首
             </h2>
             <ol className="space-y-2.5">
@@ -129,7 +129,7 @@ export default async function AlbumDetail({ params }: { params: Promise<{ id: st
     {/* White area below the coloured album block: the four albums
         closest in release date, each card linking to its detail page. */}
     <section className="bg-white">
-      <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+      <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
         <h2 className="text-sm font-bold tracking-[0.18em] text-muted">
           同期专辑 · NEARBY RELEASES
         </h2>
