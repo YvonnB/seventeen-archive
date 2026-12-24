@@ -1,24 +1,45 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ExternalLink, Search } from "lucide-react";
-import { members, type Variety, type VarietyAppearance } from "@/lib/site";
+import Link from "next/link";
+import { ExternalLink, Play, Search } from "lucide-react";
+import {
+  members,
+  type InsideSeventeen,
+  type Variety,
+  type VarietyAppearance,
+} from "@/lib/site";
 import { VarietyCard } from "./Cards";
 
 /**
- * Variety page, YouTube-home style (site owner's spec, 2026-12-24):
- * five filter chips on top （全部 / GOING SEVENTEEN / 团体综艺 / 成员自制 /
- * 外部出演； TTT and 黑手党 folded into 团体综艺）, search by title/member,
- * everything sorted newest first. GOING/团体/成员自制 render as video
- * cards (cover on top, click through to /variety/[id]/); external
- * appearances （综艺出演表） have no cover art yet, so they render as
- * full-width list rows — in the 全部 view the rows are interleaved into
- * the card grid in date order (col-span-full), keeping one timeline.
+ * Variety page, YouTube-home style (site owner's spec, 2026-12-24,
+ * revised same day): seven filter chips on top （全部 / GOING SEVENTEEN /
+ * 团体综艺 / 成员自制 / 外部出演 / 幕后花絮 / SVT Record), search by title/member,
+ * everything sorted newest first, one interleaved timeline in 全部.
+ *
+ * - GOING / 团体综艺 / 成员自制 render as video cards (click through
+ *   to /variety/[id]/). 团体综艺 is curated in app/variety/page.tsx to
+ *   dedicated full-group shows only — no GOING episodes in it.
+ * - 外部出演 (appearances) have no cover art yet: full-width list
+ *   rows. The two dedicated group shows without episode cards
+ *   （十三少年漂流记 is carded; NANA民宿 / SEVENTEEN PROJECT are not)
+ *   also appear under 团体综艺， but only once in 全部.
+ * - 幕后花絮 ([INSIDE SEVENTEEN], master table v34): thumbnail cards
+ *   clicking through to the embedded player /variety/inside/[id]/.
+ *   Upload dates are approximate, so cards show year-month only.
+ * - SVT Record ([SVT Record], master table v35): same card/player
+ *   pattern at /variety/record/[id]/; SVT Record cards that used to
+ *   sit in 成员自制 are curated out in app/variety/page.tsx so no
+ *   video shows in two sections.
  */
 
-type Filter = "all" | "going" | "group" | "member" | "appearance";
+type Filter = "all" | "going" | "group" | "member" | "appearance" | "inside" | "record";
 
 const PAGE_SIZE = 48;
+
+/** Dedicated full-group shows that live in the appearances table
+ *  (no episode cards in variety.json) but belong in 团体综艺 too. */
+const GROUP_APPEARANCE_TITLES = new Set(["NANA民宿", "SEVENTEEN PROJECT：出道大作战"]);
 
 const memberName = (id: string) => members.find((m) => m.id === id)?.name || id;
 
@@ -92,27 +113,157 @@ function AppearanceRow({ item }: { item: VarietyAppearance }) {
   );
 }
 
+/** 幕后花絮 / SVT Record card: YouTube thumbnail, click into the
+ *  embedded player. */
+function YoutubeCard({
+  item,
+  href,
+  label,
+}: {
+  item: InsideSeventeen;
+  href: string;
+  label: string;
+}) {
+  const month = item.date ? item.date.slice(0, 7) : "";
+  return (
+    <div className="group block w-full min-w-0 overflow-hidden rounded-2xl bg-white shadow-sm transition hover:shadow-md">
+      <Link
+        href={href}
+        aria-label={`站内播放 ${item.title}`}
+        className="relative block aspect-video w-full overflow-hidden bg-serenityCard"
+      >
+        {item.cover ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={item.cover}
+            alt={item.title}
+            loading="lazy"
+            referrerPolicy="no-referrer"
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+        ) : (
+          <span className="absolute inset-0 flex items-center justify-center px-4 text-center font-bold text-ink">
+            {item.title}
+          </span>
+        )}
+        <span className="absolute inset-0 flex items-center justify-center">
+          <span className="flex h-11 w-11 items-center justify-center rounded-full bg-black/60 text-white transition group-hover:scale-110">
+            <Play size={18} />
+          </span>
+        </span>
+        {item.duration && (
+          <span className="absolute bottom-2 right-2 rounded bg-black/70 px-1.5 py-0.5 text-[11px] font-semibold text-white">
+            {item.duration}
+          </span>
+        )}
+      </Link>
+      <div className="p-3">
+        <p className="line-clamp-2 font-semibold">{item.title}</p>
+        <p className="mt-0.5 text-xs text-muted">
+          {[label, month ? `${month}（近似）` : ""].filter(Boolean).join(" · ")}
+        </p>
+        {item.youtube && (
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            <a
+              href={item.youtube}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1 rounded-full bg-[#FF0033] px-4 py-2 text-sm font-semibold text-white"
+            >
+              YouTube <ExternalLink size={13} />
+            </a>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export default function VarietyBrowser({
   cards,
   appearances,
+  inside,
+  record,
 }: {
   cards: Variety[];
   appearances: VarietyAppearance[];
+  inside: InsideSeventeen[];
+  record: InsideSeventeen[];
 }) {
   const [filter, setFilter] = useState<Filter>("all");
   const [query, setQuery] = useState("");
   const [shown, setShown] = useState(PAGE_SIZE);
 
-  const counts = useMemo(
-    () => ({
-      all: cards.length + appearances.length,
-      going: cards.filter((v) => v.category === "going").length,
-      group: cards.filter((v) => v.category === "group").length,
-      member: cards.filter((v) => v.category === "member").length,
-      appearance: appearances.length,
-    }),
-    [cards, appearances]
-  );
+  type Entry = {
+    key: string;
+    date: string;
+    cats: Filter[];
+    search: string;
+    card?: Variety;
+    appearance?: VarietyAppearance;
+    insideItem?: InsideSeventeen;
+    recordItem?: InsideSeventeen;
+  };
+
+  const allEntries = useMemo<Entry[]>(() => {
+    const list: Entry[] = [];
+    for (const v of cards) {
+      const cat = (v.category || "member") as Filter;
+      list.push({
+        key: `card-${v.id}-${v.title}`,
+        date: v.date || "",
+        cats: [cat],
+        search: cardSearchText(v),
+        card: v,
+      });
+    }
+    for (const a of appearances) {
+      const cats: Filter[] = GROUP_APPEARANCE_TITLES.has(a.title)
+        ? ["appearance", "group"]
+        : ["appearance"];
+      list.push({
+        key: `appearance-${a.id}`,
+        date: a.date || "",
+        cats,
+        search: appearanceSearchText(a),
+        appearance: a,
+      });
+    }
+    for (const item of inside) {
+      list.push({
+        key: `inside-${item.id}`,
+        date: item.date || "",
+        cats: ["inside"],
+        search: item.title.toLowerCase(),
+        insideItem: item,
+      });
+    }
+    for (const item of record) {
+      list.push({
+        key: `record-${item.id}`,
+        date: item.date || "",
+        cats: ["record"],
+        search: item.title.toLowerCase(),
+        recordItem: item,
+      });
+    }
+    // Newest first; undated entries sink to the end.
+    return list.sort((x, y) => (y.date || "").localeCompare(x.date || ""));
+  }, [cards, appearances, inside, record]);
+
+  const counts = useMemo(() => {
+    const c: Record<Filter, number> = {
+      all: allEntries.length,
+      going: 0,
+      group: 0,
+      member: 0,
+      appearance: 0,
+      inside: 0,
+      record: 0,
+    };
+    for (const e of allEntries) for (const cat of e.cats) c[cat] += 1;
+    return c;
+  }, [allEntries]);
 
   const chips: { key: Filter; label: string }[] = [
     { key: "all", label: "全部" },
@@ -120,31 +271,18 @@ export default function VarietyBrowser({
     { key: "group", label: "团体综艺" },
     { key: "member", label: "成员自制" },
     { key: "appearance", label: "外部出演" },
+    { key: "inside", label: "幕后花絮" },
+    { key: "record", label: "SVT Record" },
   ];
 
-  type Entry =
-    | { kind: "card"; date: string; card: Variety }
-    | { kind: "appearance"; date: string; appearance: VarietyAppearance };
-
-  const entries = useMemo<Entry[]>(() => {
+  const entries = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const list: Entry[] = [];
-    if (filter !== "appearance") {
-      for (const v of cards) {
-        if (filter !== "all" && v.category !== filter) continue;
-        if (q && !cardSearchText(v).includes(q)) continue;
-        list.push({ kind: "card", date: v.date || "", card: v });
-      }
-    }
-    if (filter === "all" || filter === "appearance") {
-      for (const a of appearances) {
-        if (q && !appearanceSearchText(a).includes(q)) continue;
-        list.push({ kind: "appearance", date: a.date || "", appearance: a });
-      }
-    }
-    // Newest first; undated entries sink to the end.
-    return list.sort((x, y) => (y.date || "").localeCompare(x.date || ""));
-  }, [cards, appearances, filter, query]);
+    return allEntries.filter(
+      (e) =>
+        (filter === "all" || e.cats.includes(filter)) &&
+        (!q || e.search.includes(q))
+    );
+  }, [allEntries, filter, query]);
 
   const visible = entries.slice(0, shown);
 
@@ -209,13 +347,27 @@ export default function VarietyBrowser({
       ) : (
         <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4">
           {visible.map((entry) =>
-            entry.kind === "card" ? (
-              <VarietyCard key={entry.card.id + entry.card.title} item={entry.card} grid />
-            ) : (
-              <div key={entry.appearance.id} className="col-span-2 min-w-0 lg:col-span-3 xl:col-span-4">
+            entry.card ? (
+              <VarietyCard key={entry.key} item={entry.card} grid />
+            ) : entry.insideItem ? (
+              <YoutubeCard
+                key={entry.key}
+                item={entry.insideItem}
+                href={`/variety/inside/${entry.insideItem.id}/`}
+                label="幕后花絮"
+              />
+            ) : entry.recordItem ? (
+              <YoutubeCard
+                key={entry.key}
+                item={entry.recordItem}
+                href={`/variety/record/${entry.recordItem.id}/`}
+                label="SVT Record"
+              />
+            ) : entry.appearance ? (
+              <div key={entry.key} className="col-span-2 min-w-0 lg:col-span-3 xl:col-span-4">
                 <AppearanceRow item={entry.appearance} />
               </div>
-            )
+            ) : null
           )}
         </div>
       )}

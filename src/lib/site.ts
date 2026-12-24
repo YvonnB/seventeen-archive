@@ -4,6 +4,8 @@ import musicJson from "../data/music.json";
 import videosJson from "../data/videos.json";
 import varietyJson from "../data/variety.json";
 import varietyAppearancesJson from "../data/variety_appearances.json";
+import insideSeventeenJson from "../data/inside_seventeen.json";
+import svtRecordJson from "../data/svt_record.json";
 import miniteenJson from "../data/miniteen.json";
 import merchJson from "../data/merch.json";
 import caratlandJson from "../data/caratland.json";
@@ -62,6 +64,16 @@ export type VarietyAppearance = {
   youtube?: string; bilibili?: string; episode?: string;
   inVarietySheet?: boolean; pendingVerify?: boolean; note?: string;
 };
+/** 幕后花絮 (master table v34): [INSIDE SEVENTEEN] videos from the
+ *  official YouTube channel. date is approximate (yt-dlp), so the site
+ *  shows year-month only. id is the YouTube video id. */
+export type InsideSeventeen = {
+  id: string; title: string; youtube?: string; cover?: string;
+  duration?: string; date?: string; note?: string;
+};
+/** SVT Record (master table v35): [SVT Record] videos from the
+ *  official YouTube channel, same shape as InsideSeventeen. */
+export type SvtRecord = InsideSeventeen;
 export type MiniTeen = {
   id: string; name: string; memberId?: string | null; member?: string;
   imageLocal?: string; description?: string; color?: string; debut?: string;
@@ -90,6 +102,8 @@ export const songs = (musicJson as { albums: Album[]; songs: Song[] }).songs;
 export const videos = videosJson as Video[];
 export const variety = varietyJson as Variety[];
 export const varietyAppearances = varietyAppearancesJson as VarietyAppearance[];
+export const insideSeventeen = insideSeventeenJson as InsideSeventeen[];
+export const svtRecord = svtRecordJson as SvtRecord[];
 export const miniteenAll = miniteenJson as MiniTeen[];
 export const merch = merchJson as Merch[];
 export const caratland = caratlandJson as CaratLand[];

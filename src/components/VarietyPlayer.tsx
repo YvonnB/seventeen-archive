@@ -10,6 +10,8 @@ const CATEGORY_LABEL: Record<string, string> = {
   going: "GOING SEVENTEEN",
   group: "团体综艺",
   member: "成员自制综艺",
+  inside: "幕后花絮 · INSIDE SEVENTEEN",
+  record: "SVT Record",
 };
 
 /**
