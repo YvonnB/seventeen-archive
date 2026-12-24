@@ -3,6 +3,7 @@ import unitsJson from "../data/units.json";
 import musicJson from "../data/music.json";
 import videosJson from "../data/videos.json";
 import varietyJson from "../data/variety.json";
+import varietyAppearancesJson from "../data/variety_appearances.json";
 import miniteenJson from "../data/miniteen.json";
 import merchJson from "../data/merch.json";
 import caratlandJson from "../data/caratland.json";
@@ -51,7 +52,15 @@ export type Video = {
 export type Variety = {
   id: string; title: string; category?: string; date?: string;
   youtube?: string; bilibili?: string; cover?: string; note?: string;
-  episode?: string; highlight?: string;
+  episode?: string; highlight?: string; memberIds?: string[];
+};
+/** External variety appearance （综艺出演表）: list rows on /variety/,
+ *  no cover art yet (site owner's spec, 2026-12-24). */
+export type VarietyAppearance = {
+  id: string; title: string; titleOriginal?: string; date?: string;
+  members?: string; memberIds?: string[]; type?: string; platform?: string;
+  youtube?: string; bilibili?: string; episode?: string;
+  inVarietySheet?: boolean; pendingVerify?: boolean; note?: string;
 };
 export type MiniTeen = {
   id: string; name: string; memberId?: string | null; member?: string;
@@ -80,6 +89,7 @@ export const albums = (musicJson as { albums: Album[]; songs: Song[] }).albums;
 export const songs = (musicJson as { albums: Album[]; songs: Song[] }).songs;
 export const videos = videosJson as Video[];
 export const variety = varietyJson as Variety[];
+export const varietyAppearances = varietyAppearancesJson as VarietyAppearance[];
 export const miniteenAll = miniteenJson as MiniTeen[];
 export const merch = merchJson as Merch[];
 export const caratland = caratlandJson as CaratLand[];
@@ -236,7 +246,7 @@ export function songsOfAlbum(albumId: string): Song[] {
     .sort((a, b) => (a.trackNo || 0) - (b.trackNo || 0));
 }
 
-/** MV feed order: official YouTube MUSIC VIDEO playlist 1–89, then the rest newest first. */
+/** MV feed order: official YouTube MUSIC VIDEO playlist 1–90, then the rest newest first. */
 export const mvFeed = (() => {
   const mvs = videos.filter((v) => v.type === "mv");
   const inList = mvs

@@ -88,10 +88,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Albums — all 48, newest first; auto-slide OFF (it once swallowed clicks) */}
+      {/* Albums — all 49, newest first; auto-slide OFF (it once swallowed clicks) */}
       <section className="flex min-h-full w-full min-w-0 snap-start flex-col justify-center overflow-hidden bg-white py-12 sm:py-20">
         <div className="mx-auto w-full min-w-0 max-w-7xl px-4 sm:px-6">
-          <SectionHead title="全部专辑" en="Albums" sub="48 张 · 2015–2026" />
+          <SectionHead title="全部专辑" en="Albums" sub="49 张 · 2015–2026" />
           <Slider auto={false} label="all albums">
             {albumsByDate.map((a) => <AlbumCard key={a.id} album={a} />)}
           </Slider>

@@ -30,7 +30,7 @@ export default function MusicPage() {
 
   return (
     <div className="mx-auto max-w-[92rem] px-4 py-12 sm:px-6">
-      <SectionHead title="全部专辑" en="Albums" sub="48 张 · 2015–2026" />
+      <SectionHead title="全部专辑" en="Albums" sub="49 张 · 2015–2026" />
       <div className="lg:flex lg:gap-8">
         <VarietyNav sections={sections} ariaLabel="音乐板块" />
         <div className="min-w-0 flex-1">

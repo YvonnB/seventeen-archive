@@ -296,6 +296,13 @@
       "fg": "#1D1D1F",
       "accent": "#6E6E73",
       "font": "bebas"
+    },
+    "helelleh": {
+      "bg": "#10231B",
+      "fg": "#FFF3E8",
+      "accent": "#FF7A45",
+      "font": "archivo",
+      "bgGradient": "linear-gradient(160deg, #0C2018 0%, #173528 55%, #57220F 100%)"
     }
   }
 }

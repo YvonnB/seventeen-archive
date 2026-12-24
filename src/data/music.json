@@ -615,6 +615,21 @@
       "unitIds": [
         "v8"
       ]
+    },
+    {
+      "id": "helelleh",
+      "title": "Helelleh",
+      "releaseDate": "2026-12-10",
+      "type": "digital-single",
+      "titleTrack": "Helelleh",
+      "owner": "个人",
+      "appleMusic": "https://music.apple.com/us/album/helelleh-single/6841340698",
+      "spotify": "https://open.spotify.com/album/1QDdxxwl2vQiTVNTax7rJj",
+      "cover": "/images/covers/helelleh.jpg",
+      "note": "MINGYU个人数字单曲，共1曲，韩文名《헬렐레》，2026-12-10 18:00 KST无预告突袭发行，MINGYU独立作词并参与作曲；【v31】2026-12-23核实：Apple Music专辑6841340698（Helelleh - Single，1曲，℗2026 PLEDIS Entertainment）与Spotify单曲1QDdxxwl2vQiTVNTax7rJj发行日均为2026-12-10；封面为Apple Music官方封面，下载至网站public/images/covers/helelleh.jpg",
+      "memberIds": [
+        "mingyu"
+      ]
     }
   ],
   "songs": [
@@ -4304,6 +4319,21 @@
       "linksFromAlbum": true,
       "unitIds": [
         "v8"
+      ]
+    },
+    {
+      "id": "helelleh--helelleh",
+      "title": "Helelleh",
+      "albumId": "helelleh",
+      "albumTitle": "Helelleh",
+      "releaseDate": "2026-12-10",
+      "isTitleTrack": true,
+      "trackNo": 1,
+      "appleMusic": "https://music.apple.com/us/album/helelleh-single/6841340698",
+      "spotify": "https://open.spotify.com/album/1QDdxxwl2vQiTVNTax7rJj",
+      "linksFromAlbum": true,
+      "memberIds": [
+        "mingyu"
       ]
     }
   ]

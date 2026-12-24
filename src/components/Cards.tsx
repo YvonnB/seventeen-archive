@@ -169,9 +169,19 @@ export function VarietyCover({ item, large }: { item: Variety; large?: boolean }
  * hierarchy — YouTube first and solid, Bilibili smaller and outlined
  * (solid only when it is the sole link).
  */
-export function VarietyCard({ item }: { item: Variety }) {
+const VARIETY_CATEGORY_LABEL: Record<string, string> = {
+  going: "GOING SEVENTEEN",
+  group: "团体综艺",
+  member: "成员自制",
+};
+
+export function VarietyCard({ item, grid }: { item: Variety; grid?: boolean }) {
   return (
-    <div className="group block w-[min(300px,calc(100vw-3rem))] shrink-0 snap-start overflow-hidden rounded-2xl bg-white shadow-sm transition group-hover:shadow-md sm:w-[300px]">
+    <div
+      className={`group block overflow-hidden rounded-2xl bg-white shadow-sm transition group-hover:shadow-md ${
+        grid ? "w-full min-w-0" : "w-[min(300px,calc(100vw-3rem))] shrink-0 snap-start sm:w-[300px]"
+      }`}
+    >
       <Link
         href={`/variety/${varietySlug(item)}/`}
         aria-label={`放大播放 ${item.title}`}
@@ -187,7 +197,9 @@ export function VarietyCard({ item }: { item: Variety }) {
       <div className="p-3">
         <p className="line-clamp-2 font-semibold">{item.title}</p>
         <p className="mt-0.5 text-xs text-muted">
-          {item.episode || ""} {item.date || ""}
+          {[(grid && VARIETY_CATEGORY_LABEL[item.category || ""]) || "", item.episode || "", item.date || ""]
+            .filter(Boolean)
+            .join(" · ")}
         </p>
         {(item.youtube || item.bilibili) && (
           <div className="mt-3 flex flex-wrap items-center gap-2">
