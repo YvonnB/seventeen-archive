@@ -29,8 +29,12 @@ export const metadata = { title: "Variety 综艺 — SEVENTEEN ARCHIVE" };
  *   v35); music-promo uploads (trailers, track samplers,
  *   covers, highlight medleys…) are not variety and leave the page
  *   (data untouched in variety.json / the master table).
- * - 外部出演： appearance list rows, minus the 6 already represented
- *   as 团体综艺 cards (inVarietySheet) so nothing shows twice.
+ * - 外部出演： appearances minus the 6 already represented as
+ *   团体综艺 cards (inVarietySheet) so nothing shows twice. Display
+ *   (2026-12-28): entries with an official YouTube link are image
+ *   cards with the YouTube thumbnail cover; entries without an
+ *   official link are list rows without covers （链接待补）, as are
+ *   团体综艺 shows whose only links were fan uploads.
  * Data categories in variety.json are NOT rewritten — this mapping
  * lives on the variety page only, homepage rails are unchanged.
  */
