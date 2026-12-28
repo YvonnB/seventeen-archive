@@ -23,16 +23,18 @@ export default function InstagramPage() {
 
       {official && (
         <Link href={`/instagram/${official.id}/`} className="group mb-6 block">
-          <div className="relative overflow-hidden rounded-2xl shadow-sm transition group-hover:shadow-md">
-            <Img
-              src={official.image}
-              alt="SEVENTEEN"
-              className="aspect-[16/7] w-full object-cover object-bottom sm:aspect-[16/5]"
-            />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/55 to-transparent p-4 pt-10 text-white sm:p-5">
-              <p className="text-lg font-bold sm:text-xl">SEVENTEEN 官方</p>
-              <p className="text-sm text-white/85">@{official.handle}</p>
+          <div className="flex items-center gap-4 overflow-hidden rounded-2xl bg-white p-4 shadow-sm transition group-hover:shadow-md sm:gap-6 sm:p-6">
+            <div className="flex shrink-0 items-center gap-2.5 sm:gap-3">
+              <span aria-hidden className="block h-3 w-3 rotate-45 bg-serenity sm:h-3.5 sm:w-3.5" />
+              <span className="font-serif text-xl font-bold tracking-[0.18em] text-ink sm:text-3xl">
+                SEVENTEEN
+              </span>
             </div>
+            <div className="min-w-0 border-l border-ink/10 pl-4 sm:pl-6">
+              <p className="text-base font-bold sm:text-lg">SEVENTEEN 官方</p>
+              <p className="mt-0.5 truncate text-sm text-muted">@{official.handle}</p>
+            </div>
+            <span aria-hidden className="ml-auto shrink-0 text-muted transition group-hover:translate-x-0.5">→</span>
           </div>
         </Link>
       )}
@@ -44,7 +46,7 @@ export default function InstagramPage() {
               <Img
                 src={a.image}
                 alt={a.name}
-                className="aspect-[4/5] w-full object-cover object-top"
+                className="aspect-[4/5] w-full object-cover object-[50%_18%]"
               />
               <div className="p-3 text-center">
                 <p className="font-semibold">{a.name}</p>
