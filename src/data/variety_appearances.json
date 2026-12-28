@@ -447,12 +447,12 @@
     "memberIds": [],
     "type": "团体",
     "platform": "MBC Music / MBC every1",
-    "youtube": "https://www.youtube.com/watch?v=rxiVVT2YjaM",
+    "youtube": "",
     "bilibili": "",
     "episode": "EP.5",
     "inVarietySheet": false,
     "pendingVerify": false,
-    "note": "theqoo记161027有误，官方预告/韩维基为2016-10-17 EP.5；YouTube为粉丝中字搬运，非官方"
+    "note": "theqoo记161027有误，官方预告/韩维基为2016-10-17 EP.5；无官方链接，待补（2026-12-28 按官方来源规则撤下第三方链接）"
   },
   {
     "id": "untitled--2016-12-05--27",
@@ -1317,12 +1317,12 @@
     ],
     "type": "小组合",
     "platform": "Piki Pictures（网络综艺）",
-    "youtube": "https://www.youtube.com/watch?v=8_rauXs0hgA",
+    "youtube": "",
     "bilibili": "",
     "episode": "",
     "inVarietySheet": false,
     "pendingVerify": true,
-    "note": "【待核验】发布日一源记2018-07-26、粉丝整理记180729，待核；YouTube链接据粉丝整理嵌入，未独立验证标题"
+    "note": "【待核验】发布日一源记2018-07-26、粉丝整理记180729，待核；无官方链接，待补（2026-12-28 按官方来源规则撤下第三方链接）"
   },
   {
     "id": "bada--2018-08-12--76",
@@ -2862,11 +2862,11 @@
     "type": "团体",
     "platform": "Weverse/JTBC",
     "youtube": "https://www.youtube.com/watch?v=XTNvpcjogqQ",
-    "bilibili": "https://bilibili.tv/en/video/4795711778068480",
+    "bilibili": "",
     "episode": "全3期（Weverse 2023-01-28起；JTBC 2023-01-29、02-05、02-12）",
     "inVarietySheet": true,
     "pendingVerify": false,
-    "note": "YouTube为JTBC官方预告，完整正片为Weverse付费VOD；Bilibili为总表现有粉丝搬运链接"
+    "note": "YouTube为JTBC官方预告，完整正片为Weverse付费VOD；无官方链接，待补（2026-12-28 按官方来源规则撤下第三方链接）"
   },
   {
     "id": "ssulply--2023-02-06--159",
