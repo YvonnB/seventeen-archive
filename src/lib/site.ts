@@ -354,17 +354,22 @@ export function albumTheme(a: Album): AlbumTheme {
 }
 
 export type InstagramPost = {
-  id: string; url: string; image?: string; caption?: string; date?: string;
+  id: string; url: string; image?: string | null; caption?: string; date?: string;
+  type?: "photo" | "carousel" | "reel"; pinned?: boolean;
 };
 export type InstagramAccount = {
   id: string; name: string; handle: string; url: string;
   type: "official" | "member"; image?: string;
-  profile: { avatar: string | null; followers: number | null; bio: string | null };
+  profile: {
+    avatar: string | null; displayName?: string; postsCount?: number;
+    followers: string | number | null; following?: number; bio: string | null;
+  };
   posts: InstagramPost[]; fetchedAt: string | null;
 };
 /** Instagram accounts (official + 13 members, handles verified 2026-12-28).
- *  posts/profile stay empty until the user's Instagram connection works;
- *  never fill with invented posts, follower counts or avatars. */
+ *  Profile + latest 12 posts scraped 2026-12-28 from the user's logged-in
+ *  browser; thumbnails downloaded locally. Posts whose thumbnail could not
+ *  be fetched keep image=null and render as a light title block. */
 export const instagramAccounts = instagramJson as unknown as InstagramAccount[];
 export function instagramById(id: string) {
   return instagramAccounts.find((a) => a.id === id);

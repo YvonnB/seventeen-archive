@@ -8,11 +8,99 @@
     "image": "/images/hero-sea.jpg",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "SEVENTEEN",
+      "postsCount": 5604,
+      "followers": "1608万",
+      "following": 15,
+      "bio": "#SEVENTEEN Official Instagram"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "Deq4vwctEx5",
+        "url": "https://www.instagram.com/saythename_17/p/Deq4vwctEx5/",
+        "type": "photo",
+        "image": "/images/instagram/saythename_17/Deq4vwctEx5.jpg",
+        "pinned": true
+      },
+      {
+        "id": "DhX1hzctVyU",
+        "url": "https://www.instagram.com/saythename_17/reel/DhX1hzctVyU/",
+        "type": "reel",
+        "image": "/images/instagram/saythename_17/DhX1hzctVyU.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DhXaA5ntF3q",
+        "url": "https://www.instagram.com/saythename_17/reel/DhXaA5ntF3q/",
+        "type": "reel",
+        "image": "/images/instagram/saythename_17/DhXaA5ntF3q.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DhU8IEetn5F",
+        "url": "https://www.instagram.com/saythename_17/reel/DhU8IEetn5F/",
+        "type": "reel",
+        "image": "/images/instagram/saythename_17/DhU8IEetn5F.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DhSwS-4y1kI",
+        "url": "https://www.instagram.com/saythename_17/reel/DhSwS-4y1kI/",
+        "type": "reel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DhQ1s6oyZb8",
+        "url": "https://www.instagram.com/saythename_17/p/DhQ1s6oyZb8/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DhQz8kLy9iA",
+        "url": "https://www.instagram.com/saythename_17/reel/DhQz8kLy9iA/",
+        "type": "reel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DhNn4t1Sf2r",
+        "url": "https://www.instagram.com/saythename_17/p/DhNn4t1Sf2r/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DhNiTj8SSiM",
+        "url": "https://www.instagram.com/saythename_17/reel/DhNiTj8SSiM/",
+        "type": "reel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DhL9Jd0yM8F",
+        "url": "https://www.instagram.com/saythename_17/reel/DhL9Jd0yM8F/",
+        "type": "reel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DhL8gVkyY9j",
+        "url": "https://www.instagram.com/saythename_17/reel/DhL8gVkyY9j/",
+        "type": "reel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DhJt2CqS7LQ",
+        "url": "https://www.instagram.com/saythename_17/reel/DhJt2CqS7LQ/",
+        "type": "reel",
+        "image": null,
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "s-coups",
@@ -23,11 +111,99 @@
     "image": "/images/pledis/profiles/scoups.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "COUPS",
+      "postsCount": 174,
+      "followers": "923.8万",
+      "following": 16,
+      "bio": "SEVENTEEN,CARAT Leader"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DhU1L9sIP0K",
+        "url": "https://www.instagram.com/boss/reel/DhU1L9sIP0K/",
+        "type": "reel",
+        "image": "/images/instagram/sound_of_coups/DhU1L9sIP0K.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dgw9TrwmOPz",
+        "url": "https://www.instagram.com/sound_of_coups/p/Dgw9TrwmOPz/",
+        "type": "carousel",
+        "image": "/images/instagram/sound_of_coups/Dgw9TrwmOPz.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dfrz0l0mABA",
+        "url": "https://www.instagram.com/sound_of_coups/p/Dfrz0l0mABA/",
+        "type": "carousel",
+        "image": "/images/instagram/sound_of_coups/Dfrz0l0mABA.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dfj2zqQmK8m",
+        "url": "https://www.instagram.com/sound_of_coups/p/Dfj2zqQmK8m/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DfUg7qXm8YF",
+        "url": "https://www.instagram.com/sound_of_coups/p/DfUg7qXm8YF/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DeZB7m5FEF2",
+        "url": "https://www.instagram.com/sound_of_coups/p/DeZB7m5FEF2/",
+        "type": "carousel",
+        "image": "/images/instagram/sound_of_coups/DeZB7m5FEF2.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DeBbs9cFMWk",
+        "url": "https://www.instagram.com/sound_of_coups/p/DeBbs9cFMWk/",
+        "type": "carousel",
+        "image": "/images/instagram/sound_of_coups/DeBbs9cFMWk.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dd5U1txGJCn",
+        "url": "https://www.instagram.com/sound_of_coups/p/Dd5U1txGJCn/",
+        "type": "carousel",
+        "image": "/images/instagram/sound_of_coups/Dd5U1txGJCn.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dcu1PcdsgPx",
+        "url": "https://www.instagram.com/allurekorea/p/Dcu1PcdsgPx/",
+        "type": "photo",
+        "image": "/images/instagram/sound_of_coups/Dcu1PcdsgPx.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcuwKNWs-7I",
+        "url": "https://www.instagram.com/allurekorea/p/DcuwKNWs-7I/",
+        "type": "photo",
+        "image": "/images/instagram/sound_of_coups/DcuwKNWs-7I.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcQ0MYelAaW",
+        "url": "https://www.instagram.com/sound_of_coups/p/DcQ0MYelAaW/",
+        "type": "carousel",
+        "image": "/images/instagram/sound_of_coups/DcQ0MYelAaW.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcLZ3ralMYP",
+        "url": "https://www.instagram.com/sound_of_coups/p/DcLZ3ralMYP/",
+        "type": "carousel",
+        "image": "/images/instagram/sound_of_coups/DcLZ3ralMYP.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "jeonghan",
@@ -38,11 +214,99 @@
     "image": "/images/pledis/profiles/jeonghan.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "윤정한",
+      "postsCount": 171,
+      "followers": "852.8万",
+      "following": 12,
+      "bio": "SEVENTEEN"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DgrfKjNE-8P",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/DgrfKjNE-8P/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/DgrfKjNE-8P.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Df9vMBOEwpL",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/Df9vMBOEwpL/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/Df9vMBOEwpL.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dfl-fYQE4UG",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/Dfl-fYQE4UG/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/Dfl-fYQE4UG.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfjiL_pGQvj",
+        "url": "https://www.instagram.com/enyamusicglobal/reel/DfjiL_pGQvj/",
+        "type": "reel",
+        "image": "/images/instagram/jeonghaniyoo_n/DfjiL_pGQvj.jpg",
+        "pinned": false
+      },
+      {
+        "id": "De_0VU3E_ZG",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/De_0VU3E_ZG/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/De_0VU3E_ZG.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Deto_hXk3n_",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/Deto_hXk3n_/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/Deto_hXk3n_.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DerBPvqk91G",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/DerBPvqk91G/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/DerBPvqk91G.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Def0iLFhOhK",
+        "url": "https://www.instagram.com/sw19_official/reel/Def0iLFhOhK/",
+        "type": "reel",
+        "image": "/images/instagram/jeonghaniyoo_n/Def0iLFhOhK.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DebcmoCkxFV",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/DebcmoCkxFV/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/DebcmoCkxFV.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DeVyiKBk_P4",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/DeVyiKBk_P4/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/DeVyiKBk_P4.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DeREpzwE112",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/DeREpzwE112/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/DeREpzwE112.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DeLxSbVk4Fo",
+        "url": "https://www.instagram.com/jeonghaniyoo_n/p/DeLxSbVk4Fo/",
+        "type": "carousel",
+        "image": "/images/instagram/jeonghaniyoo_n/DeLxSbVk4Fo.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "joshua",
@@ -53,11 +317,99 @@
     "image": "/images/pledis/profiles/joshua.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "Joshua Hong",
+      "postsCount": 93,
+      "followers": "951.1万",
+      "following": 21,
+      "bio": "Seventeen"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DhSB7JWjyEy",
+        "url": "https://www.instagram.com/joshu_acoustic/p/DhSB7JWjyEy/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/DhSB7JWjyEy.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DhNR_yTD2lq",
+        "url": "https://www.instagram.com/joshu_acoustic/p/DhNR_yTD2lq/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/DhNR_yTD2lq.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dg18cS9klY4",
+        "url": "https://www.instagram.com/joshu_acoustic/p/Dg18cS9klY4/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/Dg18cS9klY4.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DgqJuI0Ese_",
+        "url": "https://www.instagram.com/joshu_acoustic/p/DgqJuI0Ese_/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/DgqJuI0Ese_.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DgO3l48DzcI",
+        "url": "https://www.instagram.com/joshu_acoustic/p/DgO3l48DzcI/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/DgO3l48DzcI.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DgKEK2UPvfM",
+        "url": "https://www.instagram.com/esquire.korea/reel/DgKEK2UPvfM/",
+        "type": "reel",
+        "image": "/images/instagram/joshu_acoustic/DgKEK2UPvfM.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DgKEFQ-D-_j",
+        "url": "https://www.instagram.com/esquire.korea/p/DgKEFQ-D-_j/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/DgKEFQ-D-_j.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Df9rCXbD9RY",
+        "url": "https://www.instagram.com/joshu_acoustic/p/Df9rCXbD9RY/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/Df9rCXbD9RY.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfjiL_pGQvj",
+        "url": "https://www.instagram.com/enyamusicglobal/reel/DfjiL_pGQvj/",
+        "type": "reel",
+        "image": "/images/instagram/joshu_acoustic/DfjiL_pGQvj.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfZuNm9D83G",
+        "url": "https://www.instagram.com/joshu_acoustic/p/DfZuNm9D83G/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/DfZuNm9D83G.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfXB0J3jxRH",
+        "url": "https://www.instagram.com/joshu_acoustic/p/DfXB0J3jxRH/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/DfXB0J3jxRH.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfUPCU3j_5C",
+        "url": "https://www.instagram.com/joshu_acoustic/p/DfUPCU3j_5C/",
+        "type": "carousel",
+        "image": "/images/instagram/joshu_acoustic/DfUPCU3j_5C.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "jun",
@@ -68,11 +420,99 @@
     "image": "/images/pledis/profiles/jun.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "JUN 文俊辉",
+      "postsCount": 247,
+      "followers": "713.1万",
+      "following": 18,
+      "bio": "SEVENTEEN JUN"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DhcpemIn63X",
+        "url": "https://www.instagram.com/junhui_moon/p/DhcpemIn63X/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DhcpemIn63X.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DhQM3pYH7hy",
+        "url": "https://www.instagram.com/junhui_moon/p/DhQM3pYH7hy/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DhQM3pYH7hy.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfcPxcXCYvl",
+        "url": "https://www.instagram.com/junhui_moon/p/DfcPxcXCYvl/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DfcPxcXCYvl.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DeTn91ciYjj",
+        "url": "https://www.instagram.com/junhui_moon/p/DeTn91ciYjj/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DeTn91ciYjj.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DeMKYIOCa7W",
+        "url": "https://www.instagram.com/junhui_moon/p/DeMKYIOCa7W/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DeMKYIOCa7W.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dd9VWSuiY7J",
+        "url": "https://www.instagram.com/junhui_moon/p/Dd9VWSuiY7J/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/Dd9VWSuiY7J.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DdMFUOMCV_C",
+        "url": "https://www.instagram.com/junhui_moon/p/DdMFUOMCV_C/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DdMFUOMCV_C.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Db0sj4Lib7a",
+        "url": "https://www.instagram.com/junhui_moon/p/Db0sj4Lib7a/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/Db0sj4Lib7a.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DbsBvdgCZOT",
+        "url": "https://www.instagram.com/junhui_moon/p/DbsBvdgCZOT/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DbsBvdgCZOT.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DbNcaZrCa9F",
+        "url": "https://www.instagram.com/junhui_moon/p/DbNcaZrCa9F/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DbNcaZrCa9F.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DaP9YFQCbS6",
+        "url": "https://www.instagram.com/junhui_moon/p/DaP9YFQCbS6/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DaP9YFQCbS6.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DZXv57XifFs",
+        "url": "https://www.instagram.com/junhui_moon/p/DZXv57XifFs/",
+        "type": "carousel",
+        "image": "/images/instagram/junhui_moon/DZXv57XifFs.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "hoshi",
@@ -83,11 +523,99 @@
     "image": "/images/pledis/profiles/hoshi.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "HOSHI",
+      "postsCount": 320,
+      "followers": "860.2万",
+      "following": 15,
+      "bio": "SEVENTEEN"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DeTwjruj2zT",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DeTwjruj2zT/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DeTwjruj2zT.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcYHedij6c4",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DcYHedij6c4/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DcYHedij6c4.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcYGt8iD5a2",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DcYGt8iD5a2/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DcYGt8iD5a2.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Da4x3S5jx6-",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/Da4x3S5jx6-/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/Da4x3S5jx6-.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DZmjaDrj3OK",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DZmjaDrj3OK/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DZmjaDrj3OK.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DXZAgd4j5NZ",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DXZAgd4j5NZ/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DXZAgd4j5NZ.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DWgWYJVj8A9",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DWgWYJVj8A9/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DWgWYJVj8A9.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DV3QMFEDzjR",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DV3QMFEDzjR/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DV3QMFEDzjR.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DVDmO1vD2HY",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DVDmO1vD2HY/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DVDmO1vD2HY.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DUuMh9Yj2TT",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DUuMh9Yj2TT/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DUuMh9Yj2TT.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DUSsWMFD9aI",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DUSsWMFD9aI/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DUSsWMFD9aI.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DTAIn1TDx6v",
+        "url": "https://www.instagram.com/ho5hi_kwon/p/DTAIn1TDx6v/",
+        "type": "carousel",
+        "image": "/images/instagram/ho5hi_kwon/DTAIn1TDx6v.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "wonwoo",
@@ -98,11 +626,99 @@
     "image": "/images/pledis/profiles/wonwoo.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "Wonwoo",
+      "postsCount": 108,
+      "followers": "896.5万",
+      "following": 18,
+      "bio": "SEVENTEEN 💎"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DHDhD-ZxCrd",
+        "url": "https://www.instagram.com/everyone_woo/p/DHDhD-ZxCrd/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/DHDhD-ZxCrd.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DG0HuSQRlue",
+        "url": "https://www.instagram.com/everyone_woo/p/DG0HuSQRlue/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/DG0HuSQRlue.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DGf45iEPeoV",
+        "url": "https://www.instagram.com/everyone_woo/p/DGf45iEPeoV/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/DGf45iEPeoV.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DGfoFb9g8iz",
+        "url": "https://www.instagram.com/burberry/reel/DGfoFb9g8iz/",
+        "type": "reel",
+        "image": "/images/instagram/everyone_woo/DGfoFb9g8iz.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DD6iOAeRes7",
+        "url": "https://www.instagram.com/everyone_woo/p/DD6iOAeRes7/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/DD6iOAeRes7.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DDqeeLEPVav",
+        "url": "https://www.instagram.com/everyone_woo/p/DDqeeLEPVav/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/DDqeeLEPVav.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DC8hrMOPxmH",
+        "url": "https://www.instagram.com/everyone_woo/p/DC8hrMOPxmH/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/DC8hrMOPxmH.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DAsP53Wgk_4",
+        "url": "https://www.instagram.com/burberry/p/DAsP53Wgk_4/",
+        "type": "photo",
+        "image": "/images/instagram/everyone_woo/DAsP53Wgk_4.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DAFax6CvMwT",
+        "url": "https://www.instagram.com/everyone_woo/p/DAFax6CvMwT/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/DAFax6CvMwT.jpg",
+        "pinned": false
+      },
+      {
+        "id": "C_u10c0v2TU",
+        "url": "https://www.instagram.com/everyone_woo/p/C_u10c0v2TU/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/C_u10c0v2TU.jpg",
+        "pinned": false
+      },
+      {
+        "id": "C_qWvPmvf6V",
+        "url": "https://www.instagram.com/everyone_woo/p/C_qWvPmvf6V/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/C_qWvPmvf6V.jpg",
+        "pinned": false
+      },
+      {
+        "id": "C_h9cYmxkFi",
+        "url": "https://www.instagram.com/everyone_woo/p/C_h9cYmxkFi/",
+        "type": "carousel",
+        "image": "/images/instagram/everyone_woo/C_h9cYmxkFi.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "woozi",
@@ -113,11 +729,99 @@
     "image": "/images/pledis/profiles/woozi.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "WOOZI",
+      "postsCount": 63,
+      "followers": "722.9万",
+      "following": 0,
+      "bio": "SEVENTEEN / producer"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DWRADmBDlN7",
+        "url": "https://www.instagram.com/woozi_universefactory/p/DWRADmBDlN7/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/DWRADmBDlN7.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DWQ_8kBjhNh",
+        "url": "https://www.instagram.com/woozi_universefactory/p/DWQ_8kBjhNh/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/DWQ_8kBjhNh.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DKt76dcykzs",
+        "url": "https://www.instagram.com/woozi_universefactory/p/DKt76dcykzs/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/DKt76dcykzs.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DKHOu7oy3yb",
+        "url": "https://www.instagram.com/woozi_universefactory/p/DKHOu7oy3yb/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/DKHOu7oy3yb.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DHDKrYRyFul",
+        "url": "https://www.instagram.com/woozi_universefactory/p/DHDKrYRyFul/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/DHDKrYRyFul.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DEj11c8SpLA",
+        "url": "https://www.instagram.com/woozi_universefactory/p/DEj11c8SpLA/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/DEj11c8SpLA.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DCOghpsoyT7",
+        "url": "https://www.instagram.com/woozi_universefactory/p/DCOghpsoyT7/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/DCOghpsoyT7.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DBGZh1LSte8",
+        "url": "https://www.instagram.com/woozi_universefactory/p/DBGZh1LSte8/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/DBGZh1LSte8.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DA-iO2gy7vF",
+        "url": "https://www.instagram.com/woozi_universefactory/p/DA-iO2gy7vF/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/DA-iO2gy7vF.jpg",
+        "pinned": false
+      },
+      {
+        "id": "C8T8kogSB4H",
+        "url": "https://www.instagram.com/woozi_universefactory/p/C8T8kogSB4H/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/C8T8kogSB4H.jpg",
+        "pinned": false
+      },
+      {
+        "id": "C6XazdFSpzy",
+        "url": "https://www.instagram.com/woozi_universefactory/p/C6XazdFSpzy/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/C6XazdFSpzy.jpg",
+        "pinned": false
+      },
+      {
+        "id": "C2hzuKbSZMH",
+        "url": "https://www.instagram.com/woozi_universefactory/p/C2hzuKbSZMH/",
+        "type": "photo",
+        "image": "/images/instagram/woozi_universefactory/C2hzuKbSZMH.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "the-8",
@@ -128,11 +832,99 @@
     "image": "/images/pledis/profiles/the8.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "SEVENTEEN The8",
+      "postsCount": 164,
+      "followers": "939.2万",
+      "following": 14,
+      "bio": "V8"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DhHnn6bkdx0",
+        "url": "https://www.instagram.com/xuminghao_o/p/DhHnn6bkdx0/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/DhHnn6bkdx0.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dg14u0uEbWG",
+        "url": "https://www.instagram.com/xuminghao_o/p/Dg14u0uEbWG/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/Dg14u0uEbWG.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DgxY1gfmOMe",
+        "url": "https://www.instagram.com/xuminghao_o/p/DgxY1gfmOMe/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/DgxY1gfmOMe.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DgopL5EEX-8",
+        "url": "https://www.instagram.com/xuminghao_o/p/DgopL5EEX-8/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/DgopL5EEX-8.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DgVRozhGAjA",
+        "url": "https://www.instagram.com/xuminghao_o/p/DgVRozhGAjA/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/DgVRozhGAjA.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Df1gQRJmD1U",
+        "url": "https://www.instagram.com/xuminghao_o/p/Df1gQRJmD1U/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/Df1gQRJmD1U.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfmWh4VmY0T",
+        "url": "https://www.instagram.com/xuminghao_o/p/DfmWh4VmY0T/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/DfmWh4VmY0T.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dfd91kFkbHb",
+        "url": "https://www.instagram.com/xuminghao_o/p/Dfd91kFkbHb/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/Dfd91kFkbHb.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfaAUZ8tz2P",
+        "url": "https://www.instagram.com/xuminghao_o/reel/DfaAUZ8tz2P/",
+        "type": "reel",
+        "image": "/images/instagram/xuminghao_o/DfaAUZ8tz2P.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfR6iMxmaL1",
+        "url": "https://www.instagram.com/xuminghao_o/p/DfR6iMxmaL1/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/DfR6iMxmaL1.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DfPj_DEmbfs",
+        "url": "https://www.instagram.com/xuminghao_o/p/DfPj_DEmbfs/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/DfPj_DEmbfs.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DerYPMlGaBV",
+        "url": "https://www.instagram.com/xuminghao_o/p/DerYPMlGaBV/",
+        "type": "carousel",
+        "image": "/images/instagram/xuminghao_o/DerYPMlGaBV.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "mingyu",
@@ -143,11 +935,99 @@
     "image": "/images/pledis/profiles/mingyu.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "김민규",
+      "postsCount": 438,
+      "followers": "1679万",
+      "following": 13,
+      "bio": "MinGyu Kim"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DdEQezMTsbM",
+        "url": "https://www.instagram.com/min9yu_k/reel/DdEQezMTsbM/",
+        "type": "reel",
+        "image": "/images/instagram/min9yu_k/DdEQezMTsbM.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DdDvPMhk6Fz",
+        "url": "https://www.instagram.com/min9yu_k/p/DdDvPMhk6Fz/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/DdDvPMhk6Fz.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dc-3hZQE0Tg",
+        "url": "https://www.instagram.com/min9yu_k/p/Dc-3hZQE0Tg/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/Dc-3hZQE0Tg.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dc-zcQLEzmQ",
+        "url": "https://www.instagram.com/min9yu_k/p/Dc-zcQLEzmQ/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/Dc-zcQLEzmQ.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcvV6sGkzYL",
+        "url": "https://www.instagram.com/min9yu_k/p/DcvV6sGkzYL/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/DcvV6sGkzYL.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dcifk8xkzWm",
+        "url": "https://www.instagram.com/min9yu_k/p/Dcifk8xkzWm/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/Dcifk8xkzWm.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Db-eReRk0Ut",
+        "url": "https://www.instagram.com/min9yu_k/p/Db-eReRk0Ut/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/Db-eReRk0Ut.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DbnIO8ZkxFa",
+        "url": "https://www.instagram.com/min9yu_k/p/DbnIO8ZkxFa/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/DbnIO8ZkxFa.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dbky9cskwLf",
+        "url": "https://www.instagram.com/min9yu_k/p/Dbky9cskwLf/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DbiMwFdE5yf",
+        "url": "https://www.instagram.com/min9yu_k/p/DbiMwFdE5yf/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/DbiMwFdE5yf.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DbfcLOIk86o",
+        "url": "https://www.instagram.com/min9yu_k/p/DbfcLOIk86o/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/DbfcLOIk86o.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Da-Ee5_k1BC",
+        "url": "https://www.instagram.com/min9yu_k/p/Da-Ee5_k1BC/",
+        "type": "carousel",
+        "image": "/images/instagram/min9yu_k/Da-Ee5_k1BC.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "dk",
@@ -158,11 +1038,99 @@
     "image": "/images/pledis/profiles/dk.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "도겸",
+      "postsCount": 411,
+      "followers": "819.7万",
+      "following": 16,
+      "bio": "do re mi fa sol la si do kyom🎼"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DhaMggek7Ih",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/DhaMggek7Ih/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/DhaMggek7Ih.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dg4wG_SE4Sf",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/Dg4wG_SE4Sf/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/Dg4wG_SE4Sf.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dc_JZEkEu0T",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/Dc_JZEkEu0T/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/Dc_JZEkEu0T.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dc-rH3ykl28",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/Dc-rH3ykl28/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/Dc-rH3ykl28.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcxziqGk83I",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/DcxziqGk83I/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/DcxziqGk83I.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcQTiIgExOO",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/DcQTiIgExOO/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/DcQTiIgExOO.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcLgNKLE6Rg",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/DcLgNKLE6Rg/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/DcLgNKLE6Rg.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DbpIVH3zGKe",
+        "url": "https://www.instagram.com/dk_is_dokyeom/reel/DbpIVH3zGKe/",
+        "type": "reel",
+        "image": "/images/instagram/dk_is_dokyeom/DbpIVH3zGKe.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DaufW-bE7zX",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/DaufW-bE7zX/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/DaufW-bE7zX.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DafCbVFE1jX",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/DafCbVFE1jX/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/DafCbVFE1jX.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DZZ4Ba7E5Ap",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/DZZ4Ba7E5Ap/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/DZZ4Ba7E5Ap.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DZJ1t7wk6nW",
+        "url": "https://www.instagram.com/dk_is_dokyeom/p/DZJ1t7wk6nW/",
+        "type": "carousel",
+        "image": "/images/instagram/dk_is_dokyeom/DZJ1t7wk6nW.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "seungkwan",
@@ -173,11 +1141,99 @@
     "image": "/images/pledis/profiles/seungkwan.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "승관 SEUNGKWAN",
+      "postsCount": 231,
+      "followers": "865.3万",
+      "following": 14,
+      "bio": "SEVENTEEN"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DgCE5QKksKd",
+        "url": "https://www.instagram.com/pledis_boos/p/DgCE5QKksKd/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/DgCE5QKksKd.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dewa5MnEiI3",
+        "url": "https://www.instagram.com/pledis_boos/p/Dewa5MnEiI3/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/Dewa5MnEiI3.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Db-DPbVEgpa",
+        "url": "https://www.instagram.com/pledis_boos/p/Db-DPbVEgpa/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/Db-DPbVEgpa.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Db0xCdUkoy5",
+        "url": "https://www.instagram.com/pledis_boos/p/Db0xCdUkoy5/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/Db0xCdUkoy5.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DbmwlVCEqKT",
+        "url": "https://www.instagram.com/pledis_boos/p/DbmwlVCEqKT/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/DbmwlVCEqKT.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dbf6HwREkA4",
+        "url": "https://www.instagram.com/pledis_boos/p/Dbf6HwREkA4/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/Dbf6HwREkA4.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DbKtylRknrk",
+        "url": "https://www.instagram.com/pledis_boos/p/DbKtylRknrk/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/DbKtylRknrk.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DamXTJUknc1",
+        "url": "https://www.instagram.com/pledis_boos/p/DamXTJUknc1/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/DamXTJUknc1.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DaDRIuyEtBv",
+        "url": "https://www.instagram.com/pledis_boos/p/DaDRIuyEtBv/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/DaDRIuyEtBv.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DZsFCuLkqFS",
+        "url": "https://www.instagram.com/pledis_boos/p/DZsFCuLkqFS/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/DZsFCuLkqFS.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DZUe3xMkiyz",
+        "url": "https://www.instagram.com/pledis_boos/p/DZUe3xMkiyz/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/DZUe3xMkiyz.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DYzjVB4El1w",
+        "url": "https://www.instagram.com/pledis_boos/p/DYzjVB4El1w/",
+        "type": "carousel",
+        "image": "/images/instagram/pledis_boos/DYzjVB4El1w.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "vernon",
@@ -188,11 +1244,99 @@
     "image": "/images/pledis/profiles/vernon.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "Vernon 버논",
+      "postsCount": 24,
+      "followers": "823.9万",
+      "following": 0,
+      "bio": "17 / V8"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "Deb0S1GkTgE",
+        "url": "https://www.instagram.com/sabukaru/p/Deb0S1GkTgE/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DeeerejE3E7",
+        "url": "https://www.instagram.com/vernonline/p/DeeerejE3E7/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DerSfcWDCsF",
+        "url": "https://www.instagram.com/numero.00.00/p/DerSfcWDCsF/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DerPOxQjIuR",
+        "url": "https://www.instagram.com/numero.00.00/p/DerPOxQjIuR/",
+        "type": "photo",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "Db-ud2aD3XG",
+        "url": "https://www.instagram.com/vernonline/p/Db-ud2aD3XG/",
+        "type": "photo",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DcOCy1Qj0bB",
+        "url": "https://www.instagram.com/gq_magazine_japan/p/DcOCy1Qj0bB/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DcLIjXqjO8M",
+        "url": "https://www.instagram.com/gq_magazine_japan/p/DcLIjXqjO8M/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DcIgqZ2jPz6",
+        "url": "https://www.instagram.com/vernonline/p/DcIgqZ2jPz6/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DbFhvNOD3u4",
+        "url": "https://www.instagram.com/vernonline/p/DbFhvNOD3u4/",
+        "type": "carousel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DahPd1xS7g8",
+        "url": "https://www.instagram.com/saythename_17/reel/DahPd1xS7g8/",
+        "type": "reel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "Dac8taFy6oP",
+        "url": "https://www.instagram.com/saythename_17/reel/Dac8taFy6oP/",
+        "type": "reel",
+        "image": null,
+        "pinned": false
+      },
+      {
+        "id": "DaYXoaGEq-J",
+        "url": "https://www.instagram.com/vernonline/p/DaYXoaGEq-J/",
+        "type": "carousel",
+        "image": "/images/instagram/vernonline/DaYXoaGEq-J.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   },
   {
     "id": "dino",
@@ -203,10 +1347,98 @@
     "image": "/images/pledis/profiles/dino.webp",
     "profile": {
       "avatar": null,
-      "followers": null,
-      "bio": null
+      "displayName": "이찬",
+      "postsCount": 130,
+      "followers": "686.8万",
+      "following": 13,
+      "bio": "SEVENTEEN"
     },
-    "posts": [],
-    "fetchedAt": null
+    "posts": [
+      {
+        "id": "DgpTsZCExpB",
+        "url": "https://www.instagram.com/feat.dino/p/DgpTsZCExpB/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/DgpTsZCExpB.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DdGnkeNk9UT",
+        "url": "https://www.instagram.com/feat.dino/p/DdGnkeNk9UT/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/DdGnkeNk9UT.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dc-oc-kj3Vr",
+        "url": "https://www.instagram.com/esquire.korea/p/Dc-oc-kj3Vr/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/Dc-oc-kj3Vr.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dc0VV80k854",
+        "url": "https://www.instagram.com/feat.dino/p/Dc0VV80k854/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/Dc0VV80k854.jpg",
+        "pinned": false
+      },
+      {
+        "id": "Dcqg85kE49B",
+        "url": "https://www.instagram.com/feat.dino/p/Dcqg85kE49B/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/Dcqg85kE49B.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DckbhB0k8fy",
+        "url": "https://www.instagram.com/feat.dino/p/DckbhB0k8fy/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/DckbhB0k8fy.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DciE7IsExqD",
+        "url": "https://www.instagram.com/feat.dino/p/DciE7IsExqD/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/DciE7IsExqD.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcOeCqXE3Ma",
+        "url": "https://www.instagram.com/feat.dino/p/DcOeCqXE3Ma/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/DcOeCqXE3Ma.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcLEughE5T8",
+        "url": "https://www.instagram.com/feat.dino/p/DcLEughE5T8/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/DcLEughE5T8.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcFuiCuD3Wd",
+        "url": "https://www.instagram.com/feat.dino/p/DcFuiCuD3Wd/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/DcFuiCuD3Wd.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DcAuCNBE4yn",
+        "url": "https://www.instagram.com/feat.dino/p/DcAuCNBE4yn/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/DcAuCNBE4yn.jpg",
+        "pinned": false
+      },
+      {
+        "id": "DbpaCJnkxs8",
+        "url": "https://www.instagram.com/feat.dino/p/DbpaCJnkxs8/",
+        "type": "carousel",
+        "image": "/images/instagram/feat.dino/DbpaCJnkxs8.jpg",
+        "pinned": false
+      }
+    ],
+    "fetchedAt": "2026-12-28"
   }
 ]
