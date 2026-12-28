@@ -354,7 +354,7 @@ export function albumTheme(a: Album): AlbumTheme {
 }
 
 export type InstagramPost = {
-  id: string; url: string; image?: string | null; caption?: string; date?: string;
+  id: string; url: string; caption?: string; date?: string;
   type?: "photo" | "carousel" | "reel"; pinned?: boolean;
 };
 export type InstagramAccount = {
@@ -368,8 +368,8 @@ export type InstagramAccount = {
 };
 /** Instagram accounts (official + 13 members, handles verified 2026-12-28).
  *  Profile + latest 12 posts scraped 2026-12-28 from the user's logged-in
- *  browser; thumbnails downloaded locally. Posts whose thumbnail could not
- *  be fetched keep image=null and render as a light title block. */
+ *  browser. Posts render as plain link cards (no thumbnail covers,
+ *  Olivia's call 2026-12-28). */
 export const instagramAccounts = instagramJson as unknown as InstagramAccount[];
 export function instagramById(id: string) {
   return instagramAccounts.find((a) => a.id === id);

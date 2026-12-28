@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ExternalLink, Play, Layers, Pin } from "lucide-react";
+import { ExternalLink, Play, Layers, Pin, Image as ImageIcon, ArrowUpRight } from "lucide-react";
 import { instagramAccounts, instagramById } from "@/lib/site";
 import Img from "@/components/Img";
 
@@ -15,11 +15,17 @@ export async function generateMetadata({ params }: { params: Promise<{ member: s
   return { title: account ? `${account.name} @${account.handle} — Instagram — SEVENTEEN ARCHIVE` : "Instagram — SEVENTEEN ARCHIVE" };
 }
 
+const TYPE_LABEL: Record<string, string> = {
+  photo: "图片",
+  carousel: "轮播",
+  reel: "Reel",
+};
+
 /**
  * IG-style profile page: round avatar, handle, stats, bio, link out to
- * Instagram, then a 3-column post grid (latest 12, scraped 2026-12-28).
- * Posts whose thumbnail could not be downloaded show a light title
- * block linking to the original — never a fake image.
+ * Instagram, then the latest 12 posts (scraped 2026-12-28) as plain
+ * link cards — no thumbnail covers, per Olivia's call on 2026-12-28.
+ * Each card shows the post type and opens the original on Instagram.
  */
 export default async function InstagramMemberPage({ params }: { params: Promise<{ member: string }> }) {
   const { member } = await params;
@@ -68,36 +74,46 @@ export default async function InstagramMemberPage({ params }: { params: Promise<
 
       <div className="mt-8 border-t border-[#D2D2D7] pt-6">
         {account.posts.length > 0 ? (
-          <div className="grid grid-cols-3 gap-1 sm:gap-2">
-            {account.posts.map((post) => (
-              <a
-                key={post.id}
-                href={post.url}
-                target="_blank"
-                rel="noreferrer"
-                className="group relative block overflow-hidden bg-serenityCard"
-                title={post.caption || `@${account.handle} Instagram 帖子`}
-              >
-                {post.image ? (
-                  <Img
-                    src={post.image}
-                    alt={post.caption || `${account.name} Instagram 帖子`}
-                    className="aspect-square w-full object-cover transition group-hover:opacity-85"
-                  />
-                ) : (
-                  <span className="flex aspect-square w-full flex-col items-center justify-center gap-1 bg-[#EAF0F8] p-2 text-center text-xs font-semibold text-[#4E6FA8]">
-                    @{account.handle}
-                    <span className="font-normal text-muted">点开看原帖</span>
+          <>
+            <p className="mb-3 text-sm text-muted">
+              最近 {account.posts.length} 条帖子{account.fetchedAt ? `（${account.fetchedAt} 抓取）` : ""}，点卡片去 Instagram 看原帖。
+            </p>
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
+              {account.posts.map((post, i) => (
+                <a
+                  key={post.id}
+                  href={post.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex flex-col justify-between gap-6 rounded-2xl bg-serenityCard p-4 transition hover:opacity-80"
+                  title={post.caption || `@${account.handle} Instagram 帖子`}
+                >
+                  <span className="flex items-center justify-between text-[#4E6FA8]">
+                    <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
+                      {post.type === "reel" ? (
+                        <Play size={16} fill="currentColor" />
+                      ) : post.type === "carousel" ? (
+                        <Layers size={15} />
+                      ) : (
+                        <ImageIcon size={15} />
+                      )}
+                      {TYPE_LABEL[post.type || "photo"]}
+                      {post.pinned && (
+                        <span className="inline-flex items-center gap-0.5 rounded-full bg-[#4E6FA8] px-2 py-0.5 text-[11px] font-semibold text-white">
+                          <Pin size={11} fill="currentColor" /> 置顶
+                        </span>
+                      )}
+                    </span>
+                    <span className="text-xs text-muted">{i + 1}</span>
                   </span>
-                )}
-                <span className="absolute right-1.5 top-1.5 flex gap-1 text-white drop-shadow">
-                  {post.pinned && <Pin size={15} fill="currentColor" />}
-                  {post.type === "reel" && <Play size={16} fill="currentColor" />}
-                  {post.type === "carousel" && <Layers size={15} />}
-                </span>
-              </a>
-            ))}
-          </div>
+                  <span className="inline-flex items-center gap-1 text-sm font-semibold">
+                    在 Instagram 打开
+                    <ArrowUpRight size={15} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </span>
+                </a>
+              ))}
+            </div>
+          </>
         ) : (
           <p className="py-10 text-center text-sm text-muted">
             帖子同步中，点上方按钮去 ins 看 @{account.handle} 的最新帖子。
