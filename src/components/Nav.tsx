@@ -205,7 +205,7 @@ export default function Nav() {
 
             {/* Desktop search: light-bordered input beside the brand. Typing
                 opens the overlay with the query (results live there). The
-                input only shows at xl+, where brand + search + 11 links
+                input only shows at xl+, where brand + search + 12 links
                 fit without touching; below xl the icon button opens the
                 same overlay. The input itself can shrink (min-w-0) so it
                 never overlaps the first nav link. */}
@@ -217,13 +217,13 @@ export default function Nav() {
                 onFocus={() => { if (!searchOpen) setSearchOpen(true); }}
                 placeholder="搜索歌曲 / 成员 / 节目…"
                 aria-label="搜索全站"
-                className={`w-44 min-w-0 bg-transparent text-sm outline-none 2xl:w-56 ${searchTextCls}`}
+                className={`w-36 min-w-0 bg-transparent text-sm outline-none 2xl:w-48 ${searchTextCls}`}
               />
             </div>
           </div>
 
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-            <nav className="hidden items-center gap-4 lg:flex xl:gap-5" aria-label="main">
+            <nav className="hidden items-center gap-3 lg:flex xl:gap-4" aria-label="main">
               {NAV_ITEMS.map((item) => (
                 <Link
                   key={item.href}

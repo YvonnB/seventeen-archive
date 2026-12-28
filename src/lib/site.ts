@@ -13,6 +13,7 @@ import galleryJson from "../data/gallery.json";
 import unitLiveJson from "../data/unit_live.json";
 import concertsJson from "../data/concerts.json";
 import albumThemesJson from "../data/album_themes.json";
+import instagramJson from "../data/instagram.json";
 
 /** Base-path aware asset URL (GitHub Pages project site). */
 export function asset(path: string): string {
@@ -352,6 +353,23 @@ export function albumTheme(a: Album): AlbumTheme {
   );
 }
 
+export type InstagramPost = {
+  id: string; url: string; image?: string; caption?: string; date?: string;
+};
+export type InstagramAccount = {
+  id: string; name: string; handle: string; url: string;
+  type: "official" | "member"; image?: string;
+  profile: { avatar: string | null; followers: number | null; bio: string | null };
+  posts: InstagramPost[]; fetchedAt: string | null;
+};
+/** Instagram accounts (official + 13 members, handles verified 2026-12-28).
+ *  posts/profile stay empty until the user's Instagram connection works;
+ *  never fill with invented posts, follower counts or avatars. */
+export const instagramAccounts = instagramJson as unknown as InstagramAccount[];
+export function instagramById(id: string) {
+  return instagramAccounts.find((a) => a.id === id);
+}
+
 export const NAV_ITEMS = [
   { href: "/members/", label: "Members", zh: "成员" },
   { href: "/units/", label: "Units", zh: "小分队" },
@@ -359,6 +377,7 @@ export const NAV_ITEMS = [
   { href: "/videos/", label: "Videos", zh: "视频" },
   { href: "/variety/", label: "Variety", zh: "综艺" },
   { href: "/gallery/", label: "Gallery", zh: "图库" },
+  { href: "/instagram/", label: "Instagram", zh: "ins" },
   { href: "/miniteen/", label: "MINITEEN", zh: "MiniTeen" },
   { href: "/concerts/", label: "Concert", zh: "演唱会" },
   { href: "/caratland/", label: "Carat Land", zh: "克拉岛" },
